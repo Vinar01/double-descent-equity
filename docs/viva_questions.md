@@ -1,6 +1,6 @@
 # Viva questions with defensible oral answers
 
-The mathematics below is derived in [the theoretical foundations](theoretical_foundations.md). “Our empirical result” must refer to a saved executed artifact, not a paper's reported number. Questions 36, 40, 49, and 50 deliberately specify what evidence is required; update them only after inspecting the corresponding project outputs.
+The mathematics below is derived in [the theoretical foundations](theoretical_foundations.md). “Our empirical result” refers to a saved executed artifact, not a paper's reported number. Empirical answers are grounded in [synthetic results](synthetic_results.md), [historical medium results](../artifacts/historical_medium/summary.csv), and [the large-P ablation](../artifacts/historical_large_p/summary.csv). See [interview notes](interview_notes.md) for exact row identifiers and uncertainty conventions.
 
 1. **Why does classical bias–variance intuition appear to fail?**
 
@@ -16,11 +16,11 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 4. **What exactly is the interpolation threshold?**
 
-   It is where the model can first fit every training response, meaning the relevant design has row rank equal to its number of response constraints. For a generic uncentered linear design this occurs around (p=n). With an unpenalized intercept and centered slope features, generic interpolation requires (p\geq n-1). Correlation, duplicates, and numerical rank can change the observed location.
+   It is where the model can first fit every training response, meaning the relevant design has row rank equal to its number of response constraints. For a generic uncentered linear design this occurs around $p=n$. With an unpenalized intercept and centered slope features, generic interpolation requires $p\geq n-1$. Correlation, duplicates, and numerical rank can change the observed location.
 
 5. **Why does minimum norm matter?**
 
-   For (p>n), every full-row-rank interpolant can be written as (X^\dagger y+v), (v\in\ker X). Row and null spaces are orthogonal, so its squared norm is (\|X^\dagger y\|^2+\|v\|^2). Choosing (v=0) resolves non-identifiability without adding arbitrary null-space coefficients. Its predictive merit still depends on the covariance and signal.
+   For $p>n$, every full-row-rank interpolant can be written as $X^\dagger y+v$, $v\in\ker X$. Row and null spaces are orthogonal, so its squared norm is $\|X^\dagger y\|^2+\|v\|^2$. Choosing $v=0$ resolves non-identifiability without adding arbitrary null-space coefficients. Its predictive merit still depends on the covariance and signal.
 
 6. **Is the minimum-norm solution always best?**
 
@@ -28,7 +28,7 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 7. **What happens when noise variance increases?**
 
-   In the correctly specified homoskedastic model, the noise contribution to conditional excess risk scales linearly with (\sigma^2). Near interpolation its amplification can be severe. Positive ridge usually becomes more valuable, but the optimal penalty also depends on signal, design, normalization, and the selection objective.
+   In the correctly specified homoskedastic model, the noise contribution to conditional excess risk scales linearly with $\sigma^2$. Near interpolation its amplification can be severe. Positive ridge usually becomes more valuable, but the optimal penalty also depends on signal, design, normalization, and the selection objective.
 
 8. **What if features are highly correlated?**
 
@@ -36,7 +36,7 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 9. **What if all covariance eigenvalues are equal?**
 
-   For Gaussian isotropic design, expected excess risk is (\sigma^2p/(n-p-1)) for (p<n-1) and (\tau^2(1-n/p)+\sigma^2n/(p-n-1)) for (p>n+1). The variance falls beyond interpolation but the signal bias rises. As (p/n\to\infty) with fixed nonzero signal, the estimator approaches null prediction risk, so this alone is not risk-consistent benign overfitting.
+   For Gaussian isotropic design, expected excess risk is $\sigma^2p/(n-p-1)$ for $p<n-1$ and $\tau^2(1-n/p)+\sigma^2n/(p-n-1)$ for $p>n+1$. The variance falls beyond interpolation but the signal bias rises. As $p/n\to\infty$ with fixed nonzero signal, the estimator approaches null prediction risk, so this alone is not risk-consistent benign overfitting.
 
 10. **Does rapid eigenvalue decay guarantee benign overfitting?**
 
@@ -46,13 +46,13 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
     The estimator may need large coefficients to express that signal. Ridge shrinks those directions strongly and minimum norm may prefer alternatives, creating bias. Small training variance also makes the direction hard to identify; a covariance shift can expose its error. Parameter norm alone cannot determine its prediction importance.
 
-12. **What if (n) increases while (p) remains fixed?**
+12. **What if $n$ increases while $p$ remains fixed?**
 
-    Under a stable correctly specified full-rank model and suitable moments, we eventually return to ordinary low-dimensional estimation. Gaussian OLS excess risk behaves as (\sigma^2p/n). This is a different asymptotic regime from (p/n\to\gamma>0); conclusions from one limit cannot be substituted into the other without checking assumptions.
+    Under a stable correctly specified full-rank model and suitable moments, we eventually return to ordinary low-dimensional estimation. Gaussian OLS excess risk behaves as $\sigma^2p/n$. This is a different asymptotic regime from $p/n\to\gamma>0$; conclusions from one limit cannot be substituted into the other without checking assumptions.
 
-13. **What happens as ridge (\lambda\downarrow0)?**
+13. **What happens as ridge $\lambda\downarrow0$?**
 
-    With objective (\|y-Xb\|^2/n+\lambda\|b\|^2), the SVD filter is (s/(s^2+n\lambda)). It converges to (1/s) for positive singular values and zero on the null space, producing the minimum-norm least-squares solution. A numerical cutoff must be documented because it can truncate mathematically positive directions.
+    With objective $\|y-Xb\|^2/n+\lambda\|b\|^2$, the SVD filter is $s/(s^2+n\lambda)$. It converges to $1/s$ for positive singular values and zero on the null space, producing the minimum-norm least-squares solution. A numerical cutoff must be documented because it can truncate mathematically positive directions.
 
 14. **How does implicit regularization differ from ridge?**
 
@@ -60,11 +60,11 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 15. **Why can nominal and effective complexity differ?**
 
-    For fixed ridge tuning, EDF is (\sum_jd_j/(d_j+\lambda)), plus one for an unpenalized intercept. Thousands of columns can each have almost zero response sensitivity under strong shrinkage. EDF describes a linear smoother conditional on its design and tuning; it does not include all hyperparameter-search complexity or fully describe extrapolation.
+    For fixed ridge tuning, EDF is $\sum_jd_j/(d_j+\lambda)$, plus one for an unpenalized intercept. Thousands of columns can each have almost zero response sensitivity under strong shrinkage. EDF describes a linear smoother conditional on its design and tuning; it does not include all hyperparameter-search complexity or fully describe extrapolation.
 
 16. **Why might high-dimensional ridge behave like a historical average?**
 
-    With an unpenalized intercept, training centering gives (\hat r=\bar y+(x-\bar x)^\top\hat b). As the penalty dominates all sample covariance eigenvalues, (\hat b\to0), so the forecast tends to the training mean. Without an intercept the corresponding limit is zero. This makes benchmark and intercept choices economically consequential.
+    With an unpenalized intercept, training centering gives $\hat r=\bar y+(x-\bar x)^\top\hat b$. As the penalty dominates all sample covariance eigenvalues, $\hat b\to0$, so the forecast tends to the training mean. Without an intercept the corresponding limit is zero. This makes benchmark and intercept choices economically consequential.
 
 17. **What if the predictors contain no signal?**
 
@@ -72,7 +72,7 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 18. **Why do random Fourier features approximate kernels?**
 
-    A normalized continuous shift-invariant positive-definite kernel is an expectation of complex exponentials over a nonnegative spectral probability measure. Paired sine/cosine features turn each inner product into (\cos(\omega^\top(g-g'))). Averaging independent projection draws estimates that expectation. For (P=2m) paired coordinates the normalization is (1/\sqrt m).
+    A normalized continuous shift-invariant positive-definite kernel is an expectation of complex exponentials over a nonnegative spectral probability measure. Paired sine/cosine features turn each inner product into $\cos(\omega^\top(g-g'))$. Averaging independent projection draws estimates that expectation. For $P=2m$ paired coordinates the normalization is $1/\sqrt m$.
 
 19. **Does the argument apply to an arbitrary neural network trained end to end?**
 
@@ -82,9 +82,9 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
     Yes. Test risk can fall after an interpolation peak even when the predictors have no conditional-mean information. The model might simply become less harmful as its noise contribution declines. To claim economic value we need common-date comparisons to meaningful forecasts and trading benchmarks with costs and uncertainty.
 
-21. **Can negative OOS (R^2) coexist with positive Sharpe?**
+21. **Can negative OOS $R^2$ coexist with positive Sharpe?**
 
-    Yes. OOS (R^2\) compares squared errors to a declared forecasting baseline. Sharpe compares strategy mean return to strategy volatility. A constant long market position can earn positive Sharpe while its implicit forecast is less well calibrated than the historical average. Positive exposure is not incremental predictive alpha.
+    Yes. OOS $R^2$ compares squared errors to a declared forecasting baseline. Sharpe compares strategy mean return to strategy volatility. A constant long market position can earn positive Sharpe while its implicit forecast is less well calibrated than the historical average. Positive exposure is not incremental predictive alpha.
 
 22. **Does positive Sharpe demonstrate alpha?**
 
@@ -124,9 +124,9 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 31. **How does ridge change the interpolation peak?**
 
-    It replaces the unbounded least-squares inverse factor (1/s) by (s/(s^2+n\lambda)). Positive ridge limits sensitivity to nearly singular directions and can smooth or eliminate the peak. Whether it improves total prediction loss depends on the added bias. A tuned ridge curve also requires honest tuning rather than selecting on the plotted test set.
+    It replaces the unbounded least-squares inverse factor $1/s$ by $s/(s^2+n\lambda)$. Positive ridge limits sensitivity to nearly singular directions and can smooth or eliminate the peak. Whether it improves total prediction loss depends on the added bias. A tuned ridge curve also requires honest tuning rather than selecting on the plotted test set.
 
-32. **Does an effective sample size change (P/N=1)?**
+32. **Does an effective sample size change $P/N=1$?**
 
     Not algebraically. The interpolation threshold is determined by rank and the number of training response constraints. A variance-equivalent effective sample size applies to a specific statistic and dependence structure. Report it separately; dependence may still change conditioning and uncertainty.
 
@@ -140,11 +140,11 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 35. **Why do the three requested papers disagree?**
 
-    Their claims must be compared at the level of target risk, benchmark, intercept, tuning, feature scaling, and aggregation. A claim about a falling ridgeless curve is different from a claim about incremental OOS predictability or an investable ensemble. The literature review records which full texts were actually accessible; an inaccessible paper's detailed methodology must not be asserted as verified.
+   Their claims must be compared at the level of target risk, benchmark, intercept, tuning, feature scaling, and aggregation. A claim about a falling ridgeless curve is different from a claim about incremental OOS predictability or an investable ensemble. Papers A and B were read in full. The latest full Paper C could not be obtained; accessible author slides and indexed extracts support a partial critique review. Its latest detailed claims remain unverified, as the source audit states.
 
 36. **Which published claims do our experiments support?**
 
-    Answer only after inspecting the saved experiments. Name the exact artifact, configuration, sample, metric, uncertainty, and whether the exercise is synthetic, methodological reproduction, or historical replication. Until then the correct answer is “not established.” Matching a visual curve at reduced scale does not verify all conclusions of a paper.
+   The synthetic nested DGP supports an interpolation peak and second descent while a smaller correctly specified model remains better. The historical medium run's N=120/P=600/intercept/CV ensemble has HA-relative R² 0.001039 over 1940–2020, but its paired loss interval [−0.014255, 0.014731] includes zero. The 12,000-feature strong-ridge intercept ablation converges almost to HA. These support geometry and benchmark-sensitivity mechanisms; they do not resolve all published claims or establish exact replication.
 
 37. **How would you reproduce a theoretical result mathematically?**
 
@@ -160,15 +160,15 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 40. **What is our original contribution?**
 
-    The intended contribution is a controlled mechanism study connecting rank, shrinkage, intercept treatment, aggregation, and financial benchmarks. The earned contribution must be stated from executed ablations and their limitations. Do not claim to have invented double descent, authored the source papers, or established a new theorem unless such a theorem has actually been proved.
+   An independently implemented and executed mechanism audit connects rank, shrinkage, intercept treatment, aggregation, and financial benchmarks. Known-DGP experiments identify conditional complexity benefits; historical matched forecasts reveal small uncertain incremental gains and strong-shrinkage benchmark convergence. This is an original experimental synthesis and implementation, not invention of double descent or a new proved financial theorem. The exact-latest-Paper-C audit remains incomplete.
 
-41. **Why is the model's ridge formula using (n\lambda)?**
+41. **Why is the model's ridge formula using $n\lambda$?**
 
-    The objective divides the squared-error sum by (n). Differentiation therefore gives (X^\top X+n\lambda I). A library that minimizes an unnormalized sum of squares uses an equivalent parameter (\alpha=n\lambda). A common variable name does not make numerical grids comparable.
+    The objective divides the squared-error sum by $n$. Differentiation therefore gives $X^\top X+n\lambda I$. A library that minimizes an unnormalized sum of squares uses an equivalent parameter $\alpha=n\lambda$. A common variable name does not make numerical grids comparable.
 
 42. **Can a finite simulation estimate the expected peak accurately?**
 
-    Not at the Gaussian dimensions where the relevant inverse moment is infinite. For nonzero noise this includes (p=n-1,n,n+1) in the uncentered model. Each draw may be finite, but the empirical mean is dominated by rare near-singular draws and need not stabilize. Report medians, quantiles, realized maxima, and the theoretical divergence caveat.
+    Not at the Gaussian dimensions where the relevant inverse moment is infinite. For nonzero noise this includes $p=n-1,n,n+1$ in the uncentered model. Each draw may be finite, but the empirical mean is dominated by rare near-singular draws and need not stabilize. Report medians, quantiles, realized maxima, and the theoretical divergence caveat.
 
 43. **Why might the left branch fail to descend in a synthetic linear example?**
 
@@ -184,7 +184,7 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 46. **Why use the dual solver?**
 
-    For (p\gg n), solving an (n\times n) Gram system is far cheaper than solving a (p\times p) system. The primal and dual expressions are algebraically identical for positive ridge. We compare them numerically on small designs and use SVD for minimum norm rather than forming a huge explicit inverse.
+    For $p\gg n$, solving an $n\times n$ Gram system is far cheaper than solving a $p\times p$ system. The primal and dual expressions are algebraically identical for positive ridge. We compare them numerically on small designs and use SVD for minimum norm rather than forming a huge explicit inverse.
 
 47. **Can we count each random-feature seed as a new financial sample?**
 
@@ -196,8 +196,8 @@ The mathematics below is derived in [the theoretical foundations](theoretical_fo
 
 49. **What is the project's strongest verified numerical finding?**
 
-    This is an artifact lookup, not a memorized hypothetical number. Cite the measured comparison and its uncertainty from the results table, together with the DGP or historical period. If the evidence is only synthetic, say so explicitly. If historical replication is incomplete, do not replace it with a synthetic financial-looking result.
+   One clear controlled finding is the nonlinear DGP at N=64 and fixed lambda 0.01: P=256 RFF test MSE 1.292180 versus linear 1.743147, with paired difference −0.450966 and MCSE 0.025868 across 20 seeds on a common independent bank. Historical evidence is more qualified: the N=120/P=600/CV Sharpe difference from HA at a 10 bp turnover cost is −0.031943 with interval [−0.133090, 0.055877]. These are separate simulation and historical statements, with different uncertainty interpretations.
 
 50. **How would you explain this project in a quantitative interview?**
 
-    “I study when increasing model dimension changes generalization through geometry and shrinkage, and whether those changes add return information beyond credible timing baselines. I separate forecast accuracy, interpolation, and economic value, and audit intercepts, tuning, and chronology.” Follow that with an executed result and its limitations once available. Never claim a paper's result as an independently reproduced project finding.
+   “I investigated when increasing model dimension changes generalization through geometry and shrinkage, and whether it adds information beyond credible timing baselines. Controlled simulations show conditional approximation gains, while our revised-vintage market-timing reproduction shows uncertain incremental economic value and near-HA behavior under strong shrinkage.” Follow that with the exact saved comparison and its limits. This is aggregate market timing, not a completed stock-selection alpha study.

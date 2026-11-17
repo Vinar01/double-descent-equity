@@ -1,0 +1,38 @@
+{
+  "name": "fixed",
+  "data": "data/raw/PredictorData2025.xlsx",
+  "end": "2020-12-31",
+  "holdout_start": "2001-01-01",
+  "inflation_lag": 0,
+  "windows": [
+    120
+  ],
+  "features": [
+    24
+  ],
+  "lambdas": [
+    0,
+    0.001,
+    0.1,
+    1,
+    10,
+    1000,
+    1000000000
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "bandwidth": 2,
+  "intercepts": [
+    false,
+    true
+  ],
+  "validation": true,
+  "mode": "fixed",
+  "bootstrap_reps": 499,
+  "block": 12,
+  "output": "artifacts/robustness_fixed",
+  "start": "1980-01-01"
+}

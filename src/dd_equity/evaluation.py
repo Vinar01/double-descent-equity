@@ -58,6 +58,10 @@ def paired_bootstrap(y, f, benchmark, repetitions=499, block=12, seed=1701):
 def hac_alpha(returns, benchmarks, lags=4):
     X = sm.add_constant(np.asarray(benchmarks), has_constant="add")
     r = sm.OLS(np.asarray(returns),X).fit(cov_type="HAC",cov_kwds={"maxlags":lags})
+    # A benchmark regressed on itself has exactly zero unexplained return.
+    # Roundoff residuals must not become a spurious significant alpha.
+    if np.max(np.abs(r.resid)) < 1e-12*max(1.0,float(np.std(returns))):
+        return {"alpha_annual":0.0,"alpha_t_hac":float("nan"),"alpha_ci_low":0.0,"alpha_ci_high":0.0}
     ci = r.conf_int()[0]*12
     return {"alpha_annual":float(12*r.params[0]), "alpha_t_hac":float(r.tvalues[0]),
             "alpha_ci_low":float(ci[0]), "alpha_ci_high":float(ci[1])}

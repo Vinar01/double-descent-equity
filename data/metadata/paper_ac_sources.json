@@ -1,0 +1,58 @@
+{
+  "audit_date": "2026-11-18",
+  "sources": [
+    {
+      "url": "https://economics.yale.edu/sites/default/files/2024-01/The%20Journal%20of%20Finance%20-%202023%20-%20KELLY%20-%20The%20Virtue%20of%20Complexity%20in%20Return%20Prediction%20%281%29.pdf",
+      "local_ignored_path": "artifacts/sources/paper_a_jof.pdf",
+      "bytes": 1984449,
+      "sha256": "19e8483df1e8bee731e5d19f23a9de25a01dea94a7e7a24b3bf52759cf571f91"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w30217/w30217.pdf",
+      "local_ignored_path": "artifacts/sources/paper_a_nber.pdf",
+      "bytes": 2156284,
+      "sha256": "6b4d5ae7fb77e2900ee50a2e264873316e825d427ba8eb4454d1b3565be41e71"
+    },
+    {
+      "url": "https://drive.google.com/uc?export=download&id=15GmTFjuDxVF23B6ETVAGmZmgOeNVx78P",
+      "local_ignored_path": "artifacts/sources/paper_c_slides.pdf",
+      "bytes": 13343096,
+      "sha256": "44a5a5222628b264cc07d68ff181401ce83dc2cbe4969b7560058d7e947ba8b9"
+    },
+    {
+      "url": "https://docs.google.com/presentation/d/1ZKAZ9y7MLTMD0Vnswc9SFatT0O_1UAwM/export/pptx",
+      "local_ignored_path": "artifacts/sources/paper_c_shortslides.pptx",
+      "bytes": 15780149,
+      "sha256": "49f7dc9c5fd2b0054689bf60358d0f7593c9041129b2d0325e52f118c1477de8"
+    },
+    {
+      "url": "https://codeload.github.com/Explorer-cc/jofi13298-sup-0002-replicationcode/zip/refs/heads/main",
+      "local_ignored_path": "artifacts/sources/kmz_mirror.zip",
+      "bytes": 1861531,
+      "sha256": "c7386a48dfabd6e95278977e3947403eb80e7b0cafbc59d0d017a926d2257f56"
+    }
+  ],
+  "blocked": [
+    {
+      "source": "Paper C supplied August2025 full PDF",
+      "url": "https://gsf.projectsites.aalto.fi/wp-content/uploads/sites/10/2025/09/kmz.pdf",
+      "observed_status": 404
+    },
+    {
+      "source": "Paper C latest full PDF",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/5239006.pdf?abstractid=5239006&mirid=1",
+      "observed_status": 403
+    },
+    {
+      "source": "Paper A final journal Internet Appendix",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fjofi.13298&file=jofi13298-sup-0001-Internet-Appendix.pdf",
+      "observed_status": 403
+    },
+    {
+      "source": "Paper A official replication archive",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fjofi.13298&file=jofi13298-sup-0002-ReplicationCode.zip",
+      "observed_status": 403
+    }
+  ],
+  "rights_note": "Source research files ignored and not redistributed; JoF article CC BY-NC-ND; C SSRN all rights reserved; apparent code mirror no standalone license and provenance unverified."
+}

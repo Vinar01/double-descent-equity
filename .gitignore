@@ -14,3 +14,6 @@ artifacts/*/forecasts.csv.gz
 artifacts/*/ensemble_forecasts.csv.gz
 artifacts/*/strategies.csv.gz
 tmp/
+artifacts/report_math/
+artifacts/*.prof
+artifacts/*/*.prof

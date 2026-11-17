@@ -20,7 +20,7 @@ if __name__ == "__main__":
     target=Path(m["local_path"])
     if target.exists():
         print("Existing snapshot",target,"SHA256",hashlib.sha256(target.read_bytes()).hexdigest())
-        if hashlib.sha256(target.read_bytes()).hexdigest()!=m["sha256"]:
+        if hashlib.sha256(target.read_bytes()).hexdigest()!=m["sha256"] and table_hash(target)!=m.get("monthly_table_sha256"):
             raise SystemExit("Existing file differs from audited bytes. Preserve it and audit its provenance.")
     else:
         target.parent.mkdir(parents=True,exist_ok=True)

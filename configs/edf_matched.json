@@ -1,0 +1,12 @@
+{
+  "data": "data/raw/PredictorData2025.xlsx",
+  "end": "2020-12-31",
+  "inflation_lag": 0,
+  "window": 12,
+  "features": [12, 60, 240, 600],
+  "seeds": [11, 29, 47],
+  "edf_targets": [1.5, 3, 6, 9],
+  "intercepts": [false, true],
+  "bandwidth": 2,
+  "output": "artifacts/edf_matched"
+}

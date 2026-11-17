@@ -1,0 +1,41 @@
+{
+  "name": "strict_lag_2021_2025_extension",
+  "data": "data/raw/PredictorData2025.xlsx",
+  "end": "2025-12-31",
+  "holdout_start": "2021-01-01",
+  "inflation_lag": 1,
+  "windows": [
+    12,
+    60,
+    120
+  ],
+  "features": [
+    240,
+    600
+  ],
+  "lambdas": [
+    0,
+    0.001,
+    0.1,
+    1,
+    10,
+    1000,
+    1000000000
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "bandwidth": 2,
+  "intercepts": [
+    false,
+    true
+  ],
+  "validation": true,
+  "mode": "rolling",
+  "bootstrap_reps": 499,
+  "block": 12,
+  "output": "artifacts/holdout2021",
+  "start": "2021-01-01"
+}

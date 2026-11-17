@@ -14,6 +14,8 @@ KEY = ["window","model","p","intercept","penalty"]
 
 def analyze(path):
     path = Path(path)
+    executing_script_sha256 = sha256(__file__)
+    evaluation_sha256 = sha256("src/dd_equity/evaluation.py")
     c = json.loads((path/"manifest.json").read_text())["config"]
     raw = pd.read_csv(path/"forecasts.csv.gz", dtype={"penalty":str})
     raw.date = pd.to_datetime(raw.date)
@@ -91,10 +93,12 @@ def analyze(path):
                     seed_subset = seed_subset[seed_subset[k]==v]
                 row = {**dict(zip(KEY,key)),"period":period,"cost_bps":bps,"n":n,
                        "first_date":str(a.date.min().date()),"last_date":str(a.date.max().date()),
-                       "gamma":key[2]/key[0],"mean_edf":a.edf.mean(),"edf_over_n":a.edf.mean()/key[0],
+                       "gamma":key[2]/key[0],"actual_gamma_mean":np.mean(key[2]/a.n_train),
+                       "actual_gamma_min":np.min(key[2]/a.n_train),"actual_gamma_max":np.max(key[2]/a.n_train),
+                       "mean_edf":a.edf.mean(),"edf_over_n":np.mean(a.edf/a.n_train),
                        "train_mse":a.train_mse.mean(),"coef_norm":a.coef_norm.mean(),
                        **metric,"loss_improvement":delta.mean(),"loss_ci_low":low,"loss_ci_high":high,
-                       "loss_hac_t":float(hac.tvalues[0]),"paper_sharpe_ensemble":sharpe(pgross),
+                       "loss_hac_t":float(hac.tvalues[0]) if indices is not None else np.nan,"paper_sharpe_ensemble":sharpe(pgross),
                        # This average-of-Sharpes is for the full historical period only.
                        "paper_mean_seed_sharpe_all_period":seed_subset.paper_sharpe.mean() if period=="all" else np.nan,
                        "paper_alpha_annual":alpha["alpha_annual"],"paper_alpha_t_hac":alpha["alpha_t_hac"] if indices is not None else np.nan,
@@ -133,7 +137,7 @@ def analyze(path):
             sensitivity.append({**dict(zip(KEY,key)),"block":block,"loss_improvement":delta.mean(),"low":low,"high":high})
     pd.DataFrame(sensitivity).to_csv(path/"block_sensitivity.csv",index=False)
     (path/"analysis_manifest.json").write_text(json.dumps({"input_sha256":sha256(path/"forecasts.csv.gz"),
-        "script_sha256":sha256(__file__),"config":c,"bootstrap_seed":1701,
+        "script_sha256":executing_script_sha256,"evaluation_sha256":evaluation_sha256,"config":c,"bootstrap_seed":1701,
         "interpretation":"Paired moving-block marginal exploratory intervals, no multiple-comparison discovery claims; regime inference descriptive."},indent=2))
     print(out.shape, path/"summary.csv")
     return out

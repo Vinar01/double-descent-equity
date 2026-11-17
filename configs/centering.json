@@ -1,0 +1,11 @@
+{
+  "data": "data/raw/PredictorData2025.xlsx",
+  "end": "2020-12-31",
+  "inflation_lag": 0,
+  "window": 12,
+  "features": [12, 240],
+  "seeds": [11, 29, 47],
+  "lambdas": [1, 1000],
+  "bandwidth": 2,
+  "output": "artifacts/centering"
+}
