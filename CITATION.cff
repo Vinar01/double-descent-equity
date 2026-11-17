@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this independent software project separately from the papers it studies."
+title: "Double Descent and Benign Overfitting in Equity Return Prediction"
+type: software
+version: 0.1.0
+date-released: 2026-11-18
+authors:
+  - name: "Double Descent Equity project contributors"
+license: MIT
+abstract: "Independent numerical and chronological forecasting experiments distinguishing interpolation, effective capacity and incremental market-timing value."

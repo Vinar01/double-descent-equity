@@ -1,0 +1,100 @@
+{
+  "comparison": "Current official2025 workbook versus Paper B GYdata with all14 predictors lagged one row relative to target month; no additional inflation reporting lag",
+  "paper_b_data_sha256": "7279bd1119b0aa111121e917b35320097b27da9f62a8ea90f7d8deec49e7e9d6",
+  "shape": {
+    "X": [
+      1128,
+      14
+    ],
+    "Y": [
+      1128,
+      1
+    ],
+    "dates": [
+      1128,
+      1
+    ]
+  },
+  "columns_inferred_by_matching": [
+    "dfy",
+    "infl",
+    "svar",
+    "de",
+    "lty",
+    "tms",
+    "tbl",
+    "dfr",
+    "dp",
+    "dy",
+    "ltr",
+    "ep",
+    "b/m",
+    "ntis"
+  ],
+  "target_dates": [
+    192701,
+    202012
+  ],
+  "differences": {
+    "dfy": {
+      "max_abs_difference": 3.122502256758253e-17,
+      "not_close_1e_minus_8": 0
+    },
+    "infl": {
+      "max_abs_difference": 4.7159295618994304e-08,
+      "not_close_1e_minus_8": 5
+    },
+    "svar": {
+      "max_abs_difference": 3.812781025403812e-07,
+      "not_close_1e_minus_8": 410
+    },
+    "de": {
+      "max_abs_difference": 4.997015023988638e-10,
+      "not_close_1e_minus_8": 0
+    },
+    "lty": {
+      "max_abs_difference": 6.938893903907228e-18,
+      "not_close_1e_minus_8": 0
+    },
+    "tms": {
+      "max_abs_difference": 2.7755575615628914e-17,
+      "not_close_1e_minus_8": 0
+    },
+    "tbl": {
+      "max_abs_difference": 2.7755575615628914e-17,
+      "not_close_1e_minus_8": 0
+    },
+    "dfr": {
+      "max_abs_difference": 2.0816681711721685e-17,
+      "not_close_1e_minus_8": 0
+    },
+    "dp": {
+      "max_abs_difference": 4.998970126735003e-10,
+      "not_close_1e_minus_8": 0
+    },
+    "dy": {
+      "max_abs_difference": 4.999076708145367e-10,
+      "not_close_1e_minus_8": 0
+    },
+    "ltr": {
+      "max_abs_difference": 1.3877787807814457e-17,
+      "not_close_1e_minus_8": 0
+    },
+    "ep": {
+      "max_abs_difference": 4.999818337125816e-10,
+      "not_close_1e_minus_8": 0
+    },
+    "b/m": {
+      "max_abs_difference": 0.14961256021850672,
+      "not_close_1e_minus_8": 45
+    },
+    "ntis": {
+      "max_abs_difference": 0.0006733495599865538,
+      "not_close_1e_minus_8": 614
+    },
+    "Y": {
+      "max_abs_difference": 0.0001000000000000445,
+      "not_close_1e_minus_8": 39
+    }
+  }
+}

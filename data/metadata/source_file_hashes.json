@@ -1,0 +1,115 @@
+{
+  "audit_time_utc": "2026-11-17T20:24:13.673094+00:00",
+  "files": [
+    {
+      "local_path": "artifacts/sources/paper_a_jof.pdf",
+      "bytes": 1984449,
+      "sha256": "19e8483df1e8bee731e5d19f23a9de25a01dea94a7e7a24b3bf52759cf571f91"
+    },
+    {
+      "local_path": "artifacts/sources/paper_b_2608.23761v1.txt",
+      "bytes": 102891,
+      "sha256": "a8d0cebdfc11db80d1679912ffd6bb69923a84920e91bda75947622639e505b0"
+    },
+    {
+      "local_path": "artifacts/sources/paper_b_GYdata.mat",
+      "bytes": 99286,
+      "sha256": "7279bd1119b0aa111121e917b35320097b27da9f62a8ea90f7d8deec49e7e9d6"
+    },
+    {
+      "local_path": "artifacts/sources/third_party_commit.json",
+      "bytes": 4498,
+      "sha256": "2477303a47f48d7acf472ad97d84006bfb0341676cc2b870060c1bc001a37217"
+    },
+    {
+      "local_path": "artifacts/sources/paper_a_jof_clean.txt",
+      "bytes": 140039,
+      "sha256": "c72dc8c7b25746e4bf4efe9bf7811ffc4de2b5a6d0a883812a98c60e881c16fc"
+    },
+    {
+      "local_path": "artifacts/sources/paper_b_2608.23761v1.pdf",
+      "bytes": 461162,
+      "sha256": "501c16e6e165dfdb9f578125e9390c2fa390c531498ed9f9c69935d714205b08"
+    },
+    {
+      "local_path": "artifacts/sources/paper_b_2608.23761v1.html",
+      "bytes": 787191,
+      "sha256": "cc7907309a8f6b53e6b6324e53a9e45f65a8dd9fb299c3ae4e1ee4bf027d457d"
+    },
+    {
+      "local_path": "artifacts/sources/paper_a_jof.txt",
+      "bytes": 159024,
+      "sha256": "6b0e1977fbf322acd381663fa2c7ba3f903fbae706e7cf4a5ea39e5ddd9d80b1"
+    },
+    {
+      "local_path": "artifacts/sources/mirror_tree.json",
+      "bytes": 38446,
+      "sha256": "1a47759c4f7c6057e11ba27518faa10b44906b8a1dd192fd1f8c7e98e2fa54f2"
+    },
+    {
+      "local_path": "artifacts/sources/paper_c_shortslides.pptx",
+      "bytes": 15780149,
+      "sha256": "49f7dc9c5fd2b0054689bf60358d0f7593c9041129b2d0325e52f118c1477de8"
+    },
+    {
+      "local_path": "artifacts/sources/paper_b_prose.txt",
+      "bytes": 59801,
+      "sha256": "7e38afaddf335a8e34ad1b3f2978deebd7f8094476d86cd3a1504d4d4e738a37"
+    },
+    {
+      "local_path": "artifacts/sources/third_party_metadata.json",
+      "bytes": 16669,
+      "sha256": "ea134c95eb7567e1723747872ec79506c65a4428e83964050d545369c802d838"
+    },
+    {
+      "local_path": "artifacts/sources/paper_a_nber.pdf",
+      "bytes": 2156284,
+      "sha256": "6b4d5ae7fb77e2900ee50a2e264873316e825d427ba8eb4454d1b3565be41e71"
+    },
+    {
+      "local_path": "artifacts/sources/paper_c_slides.pdf",
+      "bytes": 13343096,
+      "sha256": "44a5a5222628b264cc07d68ff181401ce83dc2cbe4969b7560058d7e947ba8b9"
+    },
+    {
+      "local_path": "artifacts/sources/third_party_tree.json",
+      "bytes": 24735,
+      "sha256": "a96b8efd45b2e095700b530756730a97c93414e829a71f1013238d8fe250cbd3"
+    },
+    {
+      "local_path": "artifacts/sources/goyal_official_home.html",
+      "bytes": 207210,
+      "sha256": "708864cd6e257ea98972080d95e1bdae782da79e1f2f7b697e7e38509247a86d"
+    },
+    {
+      "local_path": "artifacts/sources/paper_b_arxiv_abs.html",
+      "bytes": 40476,
+      "sha256": "ec811c334e99495885112c5e3b5c38a7088ac3da459e2a57bbc49a6ea9a941fc"
+    },
+    {
+      "local_path": "artifacts/sources/goyal_2008_paper.pdf",
+      "bytes": 1087972,
+      "sha256": "57ad3636290682b93dc52a2baabc9440d84ed76b2736a08a8ba7a014c6df5b7b"
+    },
+    {
+      "local_path": "artifacts/sources/paper_a_nber.txt",
+      "bytes": 279486,
+      "sha256": "b7e15e271faaa2e6bae05f39e98b13fe7bf85d446587c4d96cc3535493282a29"
+    },
+    {
+      "local_path": "artifacts/sources/paper_c_slides.txt",
+      "bytes": 94874,
+      "sha256": "44f35a169d1fce3ff8ecb4b28f5d121421f44d552b9d1ea888c717240403d3fc"
+    },
+    {
+      "local_path": "artifacts/sources/kmz_mirror.zip",
+      "bytes": 1861531,
+      "sha256": "c7386a48dfabd6e95278977e3947403eb80e7b0cafbc59d0d017a926d2257f56"
+    },
+    {
+      "local_path": "artifacts/sources/paper_b_official_tree.json",
+      "bytes": 6279,
+      "sha256": "83d2da463f403b88527242d263ccd95499c2aa1f3d912b559fc98396d581550f"
+    }
+  ]
+}

@@ -9,3 +9,8 @@ artifacts/sources/
 artifacts/reference_code/
 tmp/
 artifacts/mpl/
+artifacts/*/aligned_data.csv.gz
+artifacts/*/forecasts.csv.gz
+artifacts/*/ensemble_forecasts.csv.gz
+artifacts/*/strategies.csv.gz
+tmp/

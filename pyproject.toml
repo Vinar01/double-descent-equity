@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "double-descent-equity"
+version = "0.1.0"
+description = "Auditable experiments on interpolation, shrinkage and aggregate equity return prediction"
+requires-python = ">=3.9,<3.13"
+dependencies = ["numpy==2.0.2", "scipy==1.13.1", "pandas==2.3.3", "matplotlib==3.9.4", "statsmodels==0.14.6", "openpyxl==3.1.5"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+report = ["reportlab==4.4.10", "pypdf==6.7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

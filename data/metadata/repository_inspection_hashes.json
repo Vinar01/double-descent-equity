@@ -1,0 +1,122 @@
+{
+  "B__Bootstrap__blocked_bootstrap.m": {
+    "sha256": "0c4772a7825596119bf939667d4a1c5c251ee9aacde21e9af5491ae6d2544cfd",
+    "bytes": 1769
+  },
+  "B__raw__run_rff_cv.m": {
+    "sha256": "1a3cc03ee936b21677952c5af2e2ac87dd037a63cc7a644dede7c5eab33c7ca2",
+    "bytes": 2480
+  },
+  "B__raw__run_rff.m": {
+    "sha256": "4cf6cc9b2d24502c847e84020acc9702e60ebbf00b109443f2cb0092179d694d",
+    "bytes": 2381
+  },
+  "B__Bootstrap__test_boot_cv.m": {
+    "sha256": "39e9da6efe0955295e871d16dd0e09d466c1c5b0a702a594559a01736072ea9f",
+    "bytes": 11800
+  },
+  "B__raw__rff_cv.m": {
+    "sha256": "317faca92f82fb6e267a6aac9b0cf8475ee6f9946dcd37b9de8bb4cae873ca58",
+    "bytes": 3587
+  },
+  "LICENSE": {
+    "sha256": "c4674b1cc9c460392180b98016e96441613fa42e45cc48eca588ca592935ca3a",
+    "bytes": 1061
+  },
+  "B__raw__get_beta_manual.m": {
+    "sha256": "31594fba2a37553e2623dd7ff6c57e205520448a21b7b518d41f9e5090e6ee37",
+    "bytes": 1259
+  },
+  "B__raw__double_decent.m": {
+    "sha256": "63af09d8dc0b7da702991a3ff0aa1f07319b7bef33804c15b72fb68f0b5c3477",
+    "bytes": 5336
+  },
+  "B__raw__simple.m": {
+    "sha256": "681f66a9721c87c1af2ae64498a22fde37d59e2359e4dd1224cf41a4abd3baac",
+    "bytes": 1876
+  },
+  "src__features__build_features.py": {
+    "sha256": "2b97bbbefebb661eb743da8f801ce8988abf8838c1bb5aa1466de979f9e9e8bf",
+    "bytes": 1207
+  },
+  "B__raw__plot_alpha.m": {
+    "sha256": "65dcc23c827da2460b15c93f614a284181ad4cec8ae61d7258c62902ac47dd15",
+    "bytes": 5716
+  },
+  "B__raw__run_simple.m": {
+    "sha256": "ea41074cb8799054c109bed4848c93f9881c4ada73d6b8333370971654c2c3e8",
+    "bytes": 2095
+  },
+  "src__visualization__visualize.py": {
+    "sha256": "8fa44d6cabb249d1799f41dba5635691be1aefb1034009b78b070ae2a72dc508",
+    "bytes": 11648
+  },
+  "README.md": {
+    "sha256": "3bc561db9d4b8fdf415d007cbf95d6d5ebda03e0e5597f686719026d7cbdfe25",
+    "bytes": 18543
+  },
+  "src__models__voc_simulation.py": {
+    "sha256": "615bc2d0f457eaeff267417d42e6a6f8eb53c0d84a6b64b44afd6c5e33503e07",
+    "bytes": 8358
+  },
+  "B__Bootstrap__table_boot_cv.m": {
+    "sha256": "23dbe927cc8466a462e533acda72893ed56f3e255355cd1887695caedce40039",
+    "bytes": 5120
+  },
+  "B__Bootstrap__rff_cv_boot.m": {
+    "sha256": "1890d7aba18c2d8799db04b13252839c84d673833822444f774f19166d900492",
+    "bytes": 3966
+  },
+  "B__raw__volstdbwd.m": {
+    "sha256": "0b5e3be13ba813c08f05bfc3f44c41a10e42eca219f4b42b66376b9bbd160095",
+    "bytes": 669
+  },
+  "docs__notes__input_data_notes.md": {
+    "sha256": "aa42bbe71923050de74c4c6306a22ba663f568ad1692256b7ee57f2ba137846c",
+    "bytes": 5220
+  },
+  "src__models__ridge_solvers.py": {
+    "sha256": "6777f583e918d9b528efb355cef38608b5d80d61dfde8d5648a1ba3beebbd2bb",
+    "bytes": 2829
+  },
+  "B__raw__table_fix.m": {
+    "sha256": "d8142c42204af30c00aa2f3097b8c2327bb5aff63fb811794869dbfe1a864610",
+    "bytes": 16003
+  },
+  "B__raw__rff.m": {
+    "sha256": "785fe786214450ac1f925d248f40a8e4c2d99b8bbf0d80414804edc23d0fbf0b",
+    "bytes": 2141
+  },
+  "B__Bootstrap__volstdbwd.m": {
+    "sha256": "0b5e3be13ba813c08f05bfc3f44c41a10e42eca219f4b42b66376b9bbd160095",
+    "bytes": 669
+  },
+  "B__Bootstrap__get_beta_manual.m": {
+    "sha256": "31594fba2a37553e2623dd7ff6c57e205520448a21b7b518d41f9e5090e6ee37",
+    "bytes": 1259
+  },
+  "B__Bootstrap__run_rff_cv_boot_par.m": {
+    "sha256": "06511f7bdd933cc2cfc7214f5e75dd0fb9a54ffd095b4deba3c945f829104b64",
+    "bytes": 2257
+  },
+  "B__raw__kernel.m": {
+    "sha256": "8f6efc655a43ac20dfda770369b0570c26e456b87587b03e17d499c007195c8d",
+    "bytes": 11464
+  },
+  "B__README.md": {
+    "sha256": "319203114c3cc5e6e21b685f876fa18579307e22cf211f0bfe28ccad4a7fa606",
+    "bytes": 4885
+  },
+  "B__raw__ave_z_cv.m": {
+    "sha256": "bb98df433e36887cbf42a7e6932f2de43df52c85a466882f0613490331f8df94",
+    "bytes": 6775
+  },
+  "src__models__original_voc_code__readme.md": {
+    "sha256": "a82020899191c7af8657a0f87420b371f8af95d6937f7d82288287af0cbe0b48",
+    "bytes": 331
+  },
+  "B__raw__table_cv.m": {
+    "sha256": "7c1c3f1e1d261d5596f966c949114f87d340375dc20e20ae06a28e4232a32c6c",
+    "bytes": 12144
+  }
+}

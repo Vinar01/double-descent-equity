@@ -1,0 +1,207 @@
+{
+  "dataset": "Amit Goyal updated original equity premium predictors",
+  "official_page": "https://sites.google.com/view/agoyal145",
+  "official_landing_url": "https://docs.google.com/spreadsheets/d/1qwpl2R_DNujpU5YUkk8lacP1tTeMb9iJ/edit",
+  "download_url": "https://docs.google.com/spreadsheets/d/1qwpl2R_DNujpU5YUkk8lacP1tTeMb9iJ/export?format=xlsx",
+  "downloaded_at_utc": "2026-11-17T20:17:52.134453+00:00",
+  "local_path": "data/raw/PredictorData2025.xlsx",
+  "bytes": 485064,
+  "sha256": "8d210b779442a5a9206702060aac67c1de4283186c0f167ebdb4488d149be872",
+  "snapshot_label": "PredictorData2025.xlsx; official page labels data through2025",
+  "monthly_rows": 1860,
+  "monthly_start": 187101,
+  "monthly_end": 202512,
+  "monthly_columns": [
+    "yyyymm",
+    "Index",
+    "D12",
+    "E12",
+    "b/m",
+    "tbl",
+    "AAA",
+    "BAA",
+    "lty",
+    "ntis",
+    "Rfree",
+    "infl",
+    "ltr",
+    "corpr",
+    "svar",
+    "csp",
+    "CRSP_SPvw",
+    "CRSP_SPvwx"
+  ],
+  "license_status": "No explicit dataset redistribution license found on inspected official homepage/workbook; downloaded for local research only; do not redistribute raw data",
+  "source_change_note": "Official homepage: From2022 lty from FRED, ltr/corpr from Bloomberg indices",
+  "sheets": {
+    "Monthly": {
+      "rows": 1860,
+      "columns": [
+        "yyyymm",
+        "Index",
+        "D12",
+        "E12",
+        "b/m",
+        "tbl",
+        "AAA",
+        "BAA",
+        "lty",
+        "ntis",
+        "Rfree",
+        "infl",
+        "ltr",
+        "corpr",
+        "svar",
+        "csp",
+        "CRSP_SPvw",
+        "CRSP_SPvwx"
+      ]
+    },
+    "Quarterly": {
+      "rows": 620,
+      "columns": [
+        "yyyyq",
+        "Index",
+        "D12",
+        "E12",
+        "b/m",
+        "tbl",
+        "AAA",
+        "BAA",
+        "lty",
+        "cay",
+        "ntis",
+        "Rfree",
+        "infl",
+        "ltr",
+        "corpr",
+        "svar",
+        "csp",
+        "ik",
+        "CRSP_SPvw",
+        "CRSP_SPvwx",
+        "D3",
+        "E3"
+      ]
+    },
+    "Annual": {
+      "rows": 155,
+      "columns": [
+        "yyyy",
+        "Index",
+        "D12",
+        "E12",
+        "b/m",
+        "tbl",
+        "AAA",
+        "BAA",
+        "lty",
+        "cay",
+        "ntis",
+        "Rfree",
+        "infl",
+        "eqis",
+        "ltr",
+        "corpr",
+        "svar",
+        "csp",
+        "ik",
+        "CRSP_SPvw",
+        "CRSP_SPvwx"
+      ]
+    }
+  },
+  "monthly_nonmissing_coverage": {
+    "yyyymm": {
+      "nonmissing": 1860,
+      "first": 187101,
+      "last": 202512
+    },
+    "Index": {
+      "nonmissing": 1860,
+      "first": 187101,
+      "last": 202512
+    },
+    "D12": {
+      "nonmissing": 1860,
+      "first": 187101,
+      "last": 202512
+    },
+    "E12": {
+      "nonmissing": 1860,
+      "first": 187101,
+      "last": 202512
+    },
+    "b/m": {
+      "nonmissing": 1258,
+      "first": 192103,
+      "last": 202512
+    },
+    "tbl": {
+      "nonmissing": 1272,
+      "first": 192001,
+      "last": 202512
+    },
+    "AAA": {
+      "nonmissing": 1284,
+      "first": 191901,
+      "last": 202512
+    },
+    "BAA": {
+      "nonmissing": 1284,
+      "first": 191901,
+      "last": 202512
+    },
+    "lty": {
+      "nonmissing": 1284,
+      "first": 191901,
+      "last": 202512
+    },
+    "ntis": {
+      "nonmissing": 1189,
+      "first": 192612,
+      "last": 202512
+    },
+    "Rfree": {
+      "nonmissing": 1859,
+      "first": 187102,
+      "last": 202512
+    },
+    "infl": {
+      "nonmissing": 1355,
+      "first": 191302,
+      "last": 202512
+    },
+    "ltr": {
+      "nonmissing": 1200,
+      "first": 192601,
+      "last": 202512
+    },
+    "corpr": {
+      "nonmissing": 1200,
+      "first": 192601,
+      "last": 202512
+    },
+    "svar": {
+      "nonmissing": 1691,
+      "first": 188502,
+      "last": 202512
+    },
+    "csp": {
+      "nonmissing": 788,
+      "first": 193705,
+      "last": 200212
+    },
+    "CRSP_SPvw": {
+      "nonmissing": 1200,
+      "first": 192601,
+      "last": 202512
+    },
+    "CRSP_SPvwx": {
+      "nonmissing": 1200,
+      "first": 192601,
+      "last": 202512
+    }
+  },
+  "monthly_table_sha256": "78b78bce443eb9df1bdb0a101c262537be6c9d536af93ec69a8d84b200893f2d"
+}
