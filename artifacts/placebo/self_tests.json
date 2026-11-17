@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "contracts": [
+    "donor ends strictly before response training",
+    "exclusive donor boundary",
+    "donor contiguity and next-feature alignment",
+    "same donor under fixed seed",
+    "earlier draws independent of future target list",
+    "forecasts unchanged under future predictor mutation",
+    "intercept restores current response mean irrespective of donor features"
+  ],
+  "test_cases": 7
+}

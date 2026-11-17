@@ -1,0 +1,56 @@
+{
+  "config": {
+    "data": "data/raw/PredictorData2025.xlsx",
+    "end": "2020-12-31",
+    "inflation_lag": 0,
+    "window": 12,
+    "features": [
+      12,
+      240
+    ],
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "lambdas": [
+      1,
+      1000
+    ],
+    "bandwidth": 2,
+    "output": "artifacts/centering"
+  },
+  "git_commit": "cebdec7675a3faff135c00421ec9e0fea85410d5",
+  "git_dirty": true,
+  "source_sha256": {
+    "src/dd_equity/synthetic.py": "6d8bc91c5ac4912b0a13fd6b7d7f0410d4bd19469fb6f8539a5cb712c169bf7c",
+    "src/dd_equity/evaluation.py": "1f133babd8a805ff09957509f5fade8d4e95ce0b1a8945cb5367a384ffa77b9d",
+    "src/dd_equity/__init__.py": "fe3be4b027fce2267028f1baeaf488ba82fc80ab77f7bb2f6767b64470657c92",
+    "src/dd_equity/features.py": "90f19293d6c741451cf794f2d5b63b09011cea954135f198197db1dabea77513",
+    "src/dd_equity/financial.py": "1cdf60db5646c181e7a38a148cab2c434fb08698c39a32fd61840979f07dd946",
+    "src/dd_equity/provenance.py": "5413a6fbc2e19a14a88e0fdf96cb6bca1f67b624e68e1acfab9d7ad6764bc7f3",
+    "src/dd_equity/data.py": "b44da56e0a6d517618cf15318a86c5726ed6619073b195d66e9f9c89690b0e6c",
+    "src/dd_equity/numerics.py": "b0fe6d43455471dbd38791ca377c676e200634945e2cadaedc8a3ac8d8cf053b"
+  },
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "cpu_count": 10,
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4",
+    "statsmodels": "0.14.6",
+    "openpyxl": "3.1.5"
+  },
+  "started_utc": "2026-11-17T20:57:21.218818+00:00",
+  "finished_utc": "2026-11-17T20:57:26.954716+00:00",
+  "artifact_sha256": {
+    "summary.csv": "8ca1fdedbd1400ea7e25503c02d3562c04cf84e84f8111d31e891f1d23263b4e",
+    "equivalence.json": "a2994c0f7c2a34ff557a8c4367335ccff11f5981be95b9427d402d00cbc042ed",
+    "forecasts.csv.gz": "e711b6a31efe69aba133ae2194443ab9ff106809364a6ff809132bad20fb850d"
+  },
+  "data_sha256": "8d210b779442a5a9206702060aac67c1de4283186c0f167ebdb4488d149be872",
+  "forecast_rows": 77760,
+  "script_sha256": "063835e2b0a4e6045e9e9ffc19f766487d30732ba12870fcee95baa17fc44240"
+}

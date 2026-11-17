@@ -1,0 +1,41 @@
+/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+completed seed=11, window=12, seconds=4.7
+completed seed=29, window=12, seconds=8.2
+completed seed=47, window=12, seconds=11.7
+/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+completed seed=11, window=12, seconds=4.3
+completed seed=29, window=12, seconds=7.6
+completed seed=47, window=12, seconds=11.1
+/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+completed seed=11, window=12, seconds=4.5
+completed seed=29, window=12, seconds=8.3
+completed seed=47, window=12, seconds=12.4
+/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+completed seed=11, window=12, seconds=5.3
+completed seed=29, window=12, seconds=9.4
+completed seed=47, window=12, seconds=13.4
+/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+completed seed=11, window=120, seconds=2.4
+completed seed=29, window=120, seconds=3.7
+completed seed=47, window=120, seconds=5.0
+/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+completed seed=11, window=120, seconds=1.2
+completed seed=29, window=120, seconds=1.8
+completed seed=47, window=120, seconds=2.4
+/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+completed seed=11, window=12, seconds=0.4
+completed seed=11, window=60, seconds=1.2
+completed seed=11, window=120, seconds=3.3
+completed seed=29, window=12, seconds=3.5
+completed seed=29, window=60, seconds=4.2
+completed seed=29, window=120, seconds=6.3
+completed seed=47, window=12, seconds=6.5
+completed seed=47, window=60, seconds=7.2
+completed seed=47, window=120, seconds=9.1

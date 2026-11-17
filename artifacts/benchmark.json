@@ -1,0 +1,1029 @@
+{
+  "created_utc": "2026-11-17T20:50:53.393946+00:00",
+  "seed": 81023,
+  "repeats": 5,
+  "warmups": 1,
+  "mean_loss_penalties": [
+    0.0,
+    0.001,
+    1.0,
+    1000.0,
+    1000000000.0
+  ],
+  "timing_scope": "public estimator APIs; explicit fits include thin-SVD diagnostics",
+  "shapes": [
+    [
+      12,
+      12000
+    ],
+    [
+      60,
+      600
+    ],
+    [
+      120,
+      600
+    ],
+    [
+      120,
+      15
+    ]
+  ],
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "threadpoolctl": "3.6.0",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "logical_cpus": 10,
+  "requested_threads": 1,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "git_commit": "cebdec7675a3faff135c00421ec9e0fea85410d5",
+  "git_status_porcelain": "M docs/source_audit.md\n M scripts/analyze_financial.py\n?? artifacts/\n?? configs/holdout2021.json\n?? configs/placebo.json\n?? configs/reproduction_large_p.json\n?? configs/robustness_bandwidth1.json\n?? configs/robustness_bandwidth4.json\n?? configs/robustness_expanding.json\n?? configs/robustness_fixed.json\n?? configs/robustness_inflation_lag.json\n?? configs/robustness_no_lag_return.json\n?? data/metadata/paper_ac_sources.json\n?? docs/course_presentation.md\n?? docs/placebo_protocol.md\n?? docs/reproduction_protocol.md\n?? docs/synthetic_results.md\n?? reports/\n?? scripts/benchmark.py\n?? scripts/make_figures.py\n?? scripts/run_placebo.py",
+  "script_sha256": "664c6a92c72307f63ff43a427cec53ab72fac9aeb7d52c270211c012cf403c1c",
+  "numerics_sha256": "b0fe6d43455471dbd38791ca377c676e200634945e2cadaedc8a3ac8d8cf053b",
+  "numpy_configuration": {
+    "Compilers": {
+      "c": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "15.0.0",
+        "commands": "cc"
+      },
+      "cython": {
+        "name": "cython",
+        "linker": "cython",
+        "version": "3.0.11",
+        "commands": "cython"
+      },
+      "c++": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "15.0.0",
+        "commands": "c++"
+      }
+    },
+    "Machine Information": {
+      "host": {
+        "cpu": "aarch64",
+        "family": "aarch64",
+        "endian": "little",
+        "system": "darwin"
+      },
+      "build": {
+        "cpu": "aarch64",
+        "family": "aarch64",
+        "endian": "little",
+        "system": "darwin"
+      }
+    },
+    "Build Dependencies": {
+      "blas": {
+        "name": "accelerate",
+        "found": true,
+        "version": "unknown",
+        "detection method": "system",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown"
+      },
+      "lapack": {
+        "name": "accelerate",
+        "found": true,
+        "version": "unknown",
+        "detection method": "system",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown"
+      }
+    },
+    "Python Information": {
+      "path": "/private/var/folders/4d/0gnh84wj53j7wyk695q0tc_80000gn/T/build-env-kq4kuj35/bin/python",
+      "version": "3.9"
+    },
+    "SIMD Extensions": {
+      "baseline": [
+        "NEON",
+        "NEON_FP16",
+        "NEON_VFPV4",
+        "ASIMD"
+      ],
+      "found": [
+        "ASIMDHP"
+      ],
+      "not found": [
+        "ASIMDFHM"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "n": 12,
+      "p": 12000,
+      "intercept": false,
+      "explicit_method": "dual",
+      "svd_full_five_penalty_path": {
+        "seconds": [
+          0.00431349999999997,
+          0.0043242500000000295,
+          0.004964083000000008,
+          0.004824624999999971,
+          0.0050374169999999885
+        ],
+        "median_seconds": 0.004824624999999971,
+        "minimum_seconds": 0.00431349999999997,
+        "maximum_seconds": 0.0050374169999999885
+      },
+      "explicit_four_positive_penalty_fits": {
+        "seconds": [
+          0.018708457999999983,
+          0.018909290999999995,
+          0.019047166000000004,
+          0.019323749999999973,
+          0.019294584000000004
+        ],
+        "median_seconds": 0.019047166000000004,
+        "minimum_seconds": 0.018708457999999983,
+        "maximum_seconds": 0.019323749999999973
+      },
+      "checks": [
+        {
+          "z": 0.001,
+          "max_prediction_abs_difference": 2.220446049250313e-16,
+          "scaled_prediction_difference": 2.220446049250313e-16,
+          "edf_svd": 11.999988007102496,
+          "edf_explicit": 11.999988007102496,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1.0,
+          "max_prediction_abs_difference": 2.1510571102112408e-16,
+          "scaled_prediction_difference": 2.1510571102112408e-16,
+          "edf_svd": 11.9880190788746,
+          "edf_explicit": 11.9880190788746,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000.0,
+          "max_prediction_abs_difference": 8.326672684688674e-17,
+          "scaled_prediction_difference": 8.326672684688674e-17,
+          "edf_svd": 6.003595031283529,
+          "edf_explicit": 6.003595031283529,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000000000.0,
+          "max_prediction_abs_difference": 1.257314531080602e-22,
+          "scaled_prediction_difference": 1.257314531080602e-22,
+          "edf_svd": 1.2021684399627681e-05,
+          "edf_explicit": 1.2021684399627681e-05,
+          "edf_abs_difference": 0.0
+        }
+      ],
+      "ridgeless_train_mse": 7.899522655228312e-30,
+      "ridgeless_edf": 12.0,
+      "design_rank": 12,
+      "condition": 1.0599766979826681,
+      "thin_svd_retained_dimension": 12,
+      "cholesky_matrix_dimension": 12,
+      "forbidden_large_p_squared_matrix_allocated": false
+    },
+    {
+      "n": 12,
+      "p": 12000,
+      "intercept": true,
+      "explicit_method": "dual",
+      "svd_full_five_penalty_path": {
+        "seconds": [
+          0.004081374999999998,
+          0.0043300000000000005,
+          0.0041434589999999605,
+          0.00445720799999999,
+          0.004641041999999984
+        ],
+        "median_seconds": 0.0043300000000000005,
+        "minimum_seconds": 0.004081374999999998,
+        "maximum_seconds": 0.004641041999999984
+      },
+      "explicit_four_positive_penalty_fits": {
+        "seconds": [
+          0.019453582999999997,
+          0.020028458000000027,
+          0.020148708000000015,
+          0.019691249999999938,
+          0.019717334000000086
+        ],
+        "median_seconds": 0.019717334000000086,
+        "minimum_seconds": 0.019453582999999997,
+        "maximum_seconds": 0.020148708000000015
+      },
+      "checks": [
+        {
+          "z": 0.001,
+          "max_prediction_abs_difference": 2.220446049250313e-16,
+          "scaled_prediction_difference": 2.220446049250313e-16,
+          "edf_svd": 11.999989027780636,
+          "edf_explicit": 11.999989027780636,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1.0,
+          "max_prediction_abs_difference": 3.3306690738754696e-16,
+          "scaled_prediction_difference": 3.3306690738754696e-16,
+          "edf_svd": 11.989038716552585,
+          "edf_explicit": 11.989038716552585,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000.0,
+          "max_prediction_abs_difference": 1.1102230246251565e-16,
+          "scaled_prediction_difference": 1.1102230246251565e-16,
+          "edf_svd": 6.508614332733815,
+          "edf_explicit": 6.508614332733815,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000000000.0,
+          "max_prediction_abs_difference": 0.0,
+          "scaled_prediction_difference": 0.0,
+          "edf_svd": 1.0000110411656806,
+          "edf_explicit": 1.0000110411656806,
+          "edf_abs_difference": 0.0
+        }
+      ],
+      "ridgeless_train_mse": 2.678326575994516e-30,
+      "ridgeless_edf": 12.0,
+      "design_rank": 11,
+      "condition": null,
+      "thin_svd_retained_dimension": 12,
+      "cholesky_matrix_dimension": 12,
+      "forbidden_large_p_squared_matrix_allocated": false
+    },
+    {
+      "n": 60,
+      "p": 600,
+      "intercept": false,
+      "explicit_method": "dual",
+      "svd_full_five_penalty_path": {
+        "seconds": [
+          0.002666166999999997,
+          0.002445457999999956,
+          0.0023317079999999324,
+          0.0021569999999999645,
+          0.002191332999999962
+        ],
+        "median_seconds": 0.0023317079999999324,
+        "minimum_seconds": 0.0021569999999999645,
+        "maximum_seconds": 0.002666166999999997
+      },
+      "explicit_four_positive_penalty_fits": {
+        "seconds": [
+          0.010904542000000017,
+          0.011021417000000033,
+          0.011261167000000016,
+          0.010961166999999938,
+          0.010745167000000055
+        ],
+        "median_seconds": 0.010961166999999938,
+        "minimum_seconds": 0.010745167000000055,
+        "maximum_seconds": 0.011261167000000016
+      },
+      "checks": [
+        {
+          "z": 0.001,
+          "max_prediction_abs_difference": 1.27675647831893e-15,
+          "scaled_prediction_difference": 1.27675647831893e-15,
+          "edf_svd": 59.99338826841252,
+          "edf_explicit": 59.99338826841252,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1.0,
+          "max_prediction_abs_difference": 1.3322676295501878e-15,
+          "scaled_prediction_difference": 1.3322676295501878e-15,
+          "edf_svd": 54.100762038537404,
+          "edf_explicit": 54.100762038537404,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000.0,
+          "max_prediction_abs_difference": 5.898059818321144e-17,
+          "scaled_prediction_difference": 5.898059818321144e-17,
+          "edf_svd": 0.5968847120168731,
+          "edf_explicit": 0.5968847120168731,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000000000.0,
+          "max_prediction_abs_difference": 6.121136532892405e-23,
+          "scaled_prediction_difference": 6.121136532892405e-23,
+          "edf_svd": 6.034699228078677e-07,
+          "edf_explicit": 6.034699228078677e-07,
+          "edf_abs_difference": 0.0
+        }
+      ],
+      "ridgeless_train_mse": 4.185471479918254e-30,
+      "ridgeless_edf": 60.0,
+      "design_rank": 60,
+      "condition": 1.845882447386558,
+      "thin_svd_retained_dimension": 60,
+      "cholesky_matrix_dimension": 60,
+      "forbidden_large_p_squared_matrix_allocated": false
+    },
+    {
+      "n": 60,
+      "p": 600,
+      "intercept": true,
+      "explicit_method": "dual",
+      "svd_full_five_penalty_path": {
+        "seconds": [
+          0.002661707999999985,
+          0.002385124999999988,
+          0.0021001250000000082,
+          0.0023311249999999895,
+          0.0022289170000000524
+        ],
+        "median_seconds": 0.0023311249999999895,
+        "minimum_seconds": 0.0021001250000000082,
+        "maximum_seconds": 0.002661707999999985
+      },
+      "explicit_four_positive_penalty_fits": {
+        "seconds": [
+          0.011605666999999986,
+          0.01078012500000003,
+          0.01147766699999997,
+          0.010887165999999948,
+          0.011446207999999958
+        ],
+        "median_seconds": 0.011446207999999958,
+        "minimum_seconds": 0.01078012500000003,
+        "maximum_seconds": 0.011605666999999986
+      },
+      "checks": [
+        {
+          "z": 0.001,
+          "max_prediction_abs_difference": 1.27675647831893e-15,
+          "scaled_prediction_difference": 1.27675647831893e-15,
+          "edf_svd": 59.99350512898642,
+          "edf_explicit": 59.99350512898642,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1.0,
+          "max_prediction_abs_difference": 1.4432899320127035e-15,
+          "scaled_prediction_difference": 1.4432899320127035e-15,
+          "edf_svd": 54.203481887827174,
+          "edf_explicit": 54.203481887827174,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000.0,
+          "max_prediction_abs_difference": 2.7755575615628914e-17,
+          "scaled_prediction_difference": 2.7755575615628914e-17,
+          "edf_svd": 1.5866724303214188,
+          "edf_explicit": 1.5866724303214188,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000000000.0,
+          "max_prediction_abs_difference": 0.0,
+          "scaled_prediction_difference": 0.0,
+          "edf_svd": 1.0000005931344083,
+          "edf_explicit": 1.0000005931344083,
+          "edf_abs_difference": 0.0
+        }
+      ],
+      "ridgeless_train_mse": 2.7067713575669002e-30,
+      "ridgeless_edf": 60.0,
+      "design_rank": 59,
+      "condition": null,
+      "thin_svd_retained_dimension": 60,
+      "cholesky_matrix_dimension": 60,
+      "forbidden_large_p_squared_matrix_allocated": false
+    },
+    {
+      "n": 120,
+      "p": 600,
+      "intercept": false,
+      "explicit_method": "dual",
+      "svd_full_five_penalty_path": {
+        "seconds": [
+          0.00926345900000003,
+          0.006759500000000029,
+          0.006588958000000034,
+          0.007001458999999932,
+          0.006950875000000023
+        ],
+        "median_seconds": 0.006950875000000023,
+        "minimum_seconds": 0.006588958000000034,
+        "maximum_seconds": 0.00926345900000003
+      },
+      "explicit_four_positive_penalty_fits": {
+        "seconds": [
+          0.03183729099999999,
+          0.03155295899999999,
+          0.030178457999999964,
+          0.03269845799999993,
+          0.030678499999999942
+        ],
+        "median_seconds": 0.03155295899999999,
+        "minimum_seconds": 0.030178457999999964,
+        "maximum_seconds": 0.03269845799999993
+      },
+      "checks": [
+        {
+          "z": 0.001,
+          "max_prediction_abs_difference": 2.4424906541753444e-15,
+          "scaled_prediction_difference": 2.4424906541753444e-15,
+          "edf_svd": 119.96962766216119,
+          "edf_explicit": 119.96962766216119,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1.0,
+          "max_prediction_abs_difference": 1.7763568394002505e-15,
+          "scaled_prediction_difference": 1.7763568394002505e-15,
+          "edf_svd": 96.6896761255955,
+          "edf_explicit": 96.6896761255955,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000.0,
+          "max_prediction_abs_difference": 1.431146867680866e-17,
+          "scaled_prediction_difference": 1.431146867680866e-17,
+          "edf_svd": 0.5939421580621745,
+          "edf_explicit": 0.5939421580621745,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000000000.0,
+          "max_prediction_abs_difference": 1.5716431638507526e-23,
+          "scaled_prediction_difference": 1.5716431638507526e-23,
+          "edf_svd": 5.975161029129888e-07,
+          "edf_explicit": 5.975161029129888e-07,
+          "edf_abs_difference": 0.0
+        }
+      ],
+      "ridgeless_train_mse": 5.184129952512444e-30,
+      "ridgeless_edf": 120.0,
+      "design_rank": 120,
+      "condition": 2.5816247323093484,
+      "thin_svd_retained_dimension": 120,
+      "cholesky_matrix_dimension": 120,
+      "forbidden_large_p_squared_matrix_allocated": false
+    },
+    {
+      "n": 120,
+      "p": 600,
+      "intercept": true,
+      "explicit_method": "dual",
+      "svd_full_five_penalty_path": {
+        "seconds": [
+          0.00719854200000003,
+          0.007072500000000037,
+          0.006726124999999916,
+          0.006915208000000006,
+          0.006751375000000004
+        ],
+        "median_seconds": 0.006915208000000006,
+        "minimum_seconds": 0.006726124999999916,
+        "maximum_seconds": 0.00719854200000003
+      },
+      "explicit_four_positive_penalty_fits": {
+        "seconds": [
+          0.030929874999999996,
+          0.03084399999999987,
+          0.031571083,
+          0.03302650000000007,
+          0.03431345799999996
+        ],
+        "median_seconds": 0.031571083,
+        "minimum_seconds": 0.03084399999999987,
+        "maximum_seconds": 0.03431345799999996
+      },
+      "checks": [
+        {
+          "z": 0.001,
+          "max_prediction_abs_difference": 2.609024107869118e-15,
+          "scaled_prediction_difference": 2.430208245791125e-15,
+          "edf_svd": 119.96998306632008,
+          "edf_explicit": 119.96998306632008,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1.0,
+          "max_prediction_abs_difference": 1.5543122344752192e-15,
+          "scaled_prediction_difference": 1.5543122344752192e-15,
+          "edf_svd": 96.92956836613766,
+          "edf_explicit": 96.92956836613766,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000.0,
+          "max_prediction_abs_difference": 1.3877787807814457e-17,
+          "scaled_prediction_difference": 1.3877787807814457e-17,
+          "edf_svd": 1.5890535228820322,
+          "edf_explicit": 1.5890535228820322,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000000000.0,
+          "max_prediction_abs_difference": 0.0,
+          "scaled_prediction_difference": 0.0,
+          "edf_svd": 1.000000592591026,
+          "edf_explicit": 1.000000592591026,
+          "edf_abs_difference": 0.0
+        }
+      ],
+      "ridgeless_train_mse": 5.32080878707615e-30,
+      "ridgeless_edf": 120.0,
+      "design_rank": 119,
+      "condition": null,
+      "thin_svd_retained_dimension": 120,
+      "cholesky_matrix_dimension": 120,
+      "forbidden_large_p_squared_matrix_allocated": false
+    },
+    {
+      "n": 120,
+      "p": 15,
+      "intercept": false,
+      "explicit_method": "primal",
+      "svd_full_five_penalty_path": {
+        "seconds": [
+          0.00011104199999989461,
+          0.00011066699999995322,
+          0.00010741699999994303,
+          0.00010420799999999453,
+          0.00010837500000016043
+        ],
+        "median_seconds": 0.00010837500000016043,
+        "minimum_seconds": 0.00010420799999999453,
+        "maximum_seconds": 0.00011104199999989461
+      },
+      "explicit_four_positive_penalty_fits": {
+        "seconds": [
+          0.0004457499999999115,
+          0.00044741700000017204,
+          0.00046166600000008273,
+          0.00044741599999986725,
+          0.00043095900000000853
+        ],
+        "median_seconds": 0.00044741599999986725,
+        "minimum_seconds": 0.00043095900000000853,
+        "maximum_seconds": 0.00046166600000008273
+      },
+      "checks": [
+        {
+          "z": 0.001,
+          "max_prediction_abs_difference": 8.881784197001252e-16,
+          "scaled_prediction_difference": 7.898526540282574e-16,
+          "edf_svd": 14.983400596067264,
+          "edf_explicit": 14.983400596067264,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1.0,
+          "max_prediction_abs_difference": 4.163336342344337e-16,
+          "scaled_prediction_difference": 4.163336342344337e-16,
+          "edf_svd": 7.380211647039074,
+          "edf_explicit": 7.380211647039074,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000.0,
+          "max_prediction_abs_difference": 9.75781955236954e-19,
+          "scaled_prediction_difference": 9.75781955236954e-19,
+          "edf_svd": 0.015430365259533951,
+          "edf_explicit": 0.015430365259533951,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000000000.0,
+          "max_prediction_abs_difference": 8.788794008375919e-25,
+          "scaled_prediction_difference": 8.788794008375919e-25,
+          "edf_svd": 1.5448161911442824e-08,
+          "edf_explicit": 1.5448161911442824e-08,
+          "edf_abs_difference": 0.0
+        }
+      ],
+      "ridgeless_train_mse": 0.7217145817813382,
+      "ridgeless_edf": 15.0,
+      "design_rank": 15,
+      "condition": 1.9465371079511604,
+      "thin_svd_retained_dimension": 15,
+      "cholesky_matrix_dimension": 15,
+      "forbidden_large_p_squared_matrix_allocated": false
+    },
+    {
+      "n": 120,
+      "p": 15,
+      "intercept": true,
+      "explicit_method": "primal",
+      "svd_full_five_penalty_path": {
+        "seconds": [
+          0.00014233299999988347,
+          0.00013825000000000642,
+          0.00013633299999993298,
+          0.00013741599999983478,
+          0.00013550000000006612
+        ],
+        "median_seconds": 0.00013741599999983478,
+        "minimum_seconds": 0.00013550000000006612,
+        "maximum_seconds": 0.00014233299999988347
+      },
+      "explicit_four_positive_penalty_fits": {
+        "seconds": [
+          0.0005183330000000375,
+          0.0005132500000000206,
+          0.0005140829999998875,
+          0.0005102919999999678,
+          0.000781374999999862
+        ],
+        "median_seconds": 0.0005140829999998875,
+        "minimum_seconds": 0.0005102919999999678,
+        "maximum_seconds": 0.000781374999999862
+      },
+      "checks": [
+        {
+          "z": 0.001,
+          "max_prediction_abs_difference": 1.4710455076283324e-15,
+          "scaled_prediction_difference": 1.3034794109688365e-15,
+          "edf_svd": 15.983363778295752,
+          "edf_explicit": 15.983363778295752,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1.0,
+          "max_prediction_abs_difference": 6.106226635438361e-16,
+          "scaled_prediction_difference": 6.106226635438361e-16,
+          "edf_svd": 8.370908667914922,
+          "edf_explicit": 8.370908667914922,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000.0,
+          "max_prediction_abs_difference": 2.5478751053409354e-18,
+          "scaled_prediction_difference": 2.5478751053409354e-18,
+          "edf_svd": 1.0153902500456786,
+          "edf_explicit": 1.0153902500456786,
+          "edf_abs_difference": 0.0
+        },
+        {
+          "z": 1000000000.0,
+          "max_prediction_abs_difference": 0.0,
+          "scaled_prediction_difference": 0.0,
+          "edf_svd": 1.000000015407958,
+          "edf_explicit": 1.000000015407958,
+          "edf_abs_difference": 0.0
+        }
+      ],
+      "ridgeless_train_mse": 0.7216947120180592,
+      "ridgeless_edf": 16.0,
+      "design_rank": 15,
+      "condition": 1.9472026685840664,
+      "thin_svd_retained_dimension": 15,
+      "cholesky_matrix_dimension": 15,
+      "forbidden_large_p_squared_matrix_allocated": false
+    }
+  ],
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "/Users/evi/Library/Python/3.9/lib/python/site-packages/scipy/.dylibs/libopenblas.0.dylib",
+      "version": "0.3.27",
+      "threading_layer": "pthreads",
+      "architecture": "neoversen1"
+    }
+  ],
+  "profile": {
+    "source_config": "configs/reproduction_small.json",
+    "source_config_sha256": "cc6ff7789513c6d79f549fcc8c93cf73b2e5bb2df4bf429c04a59775a4dc870a",
+    "effective_config": {
+      "name": "benchmark_profile_small",
+      "data": "data/raw/PredictorData2025.xlsx",
+      "end": "2020-12-31",
+      "start": "2018-01-01",
+      "holdout_start": "2019-01-01",
+      "inflation_lag": 1,
+      "windows": [
+        12,
+        60
+      ],
+      "features": [
+        2,
+        12,
+        24,
+        120
+      ],
+      "lambdas": [
+        0,
+        0.001,
+        1,
+        1000,
+        1000000000
+      ],
+      "seeds": [
+        11,
+        29
+      ],
+      "bandwidth": 2,
+      "intercepts": [
+        false,
+        true
+      ],
+      "validation": true,
+      "mode": "rolling",
+      "bootstrap_reps": 99,
+      "block": 6,
+      "output": "artifacts/benchmark_profile_small"
+    },
+    "elapsed_seconds": 1.346969875,
+    "stats_text": "artifacts/benchmark_profile.txt",
+    "stats_binary": "artifacts/benchmark_profile.prof",
+    "top_cumulative_functions": [
+      {
+        "file": "/Users/evi/Documents/ChatGPT/Double Descent/src/dd_equity/financial.py",
+        "line": 25,
+        "function": "run",
+        "primitive_calls": 1,
+        "calls": 1,
+        "own_seconds": 0.048595521,
+        "cumulative_seconds": 1.34291925
+      },
+      {
+        "file": "/Users/evi/Documents/ChatGPT/Double Descent/src/dd_equity/numerics.py",
+        "line": 34,
+        "function": "ridge_path",
+        "primitive_calls": 2592,
+        "calls": 2592,
+        "own_seconds": 0.10850048100000001,
+        "cumulative_seconds": 0.44503381700000005
+      },
+      {
+        "file": "/Users/evi/Documents/ChatGPT/Double Descent/src/dd_equity/data.py",
+        "line": 10,
+        "function": "load_goyal",
+        "primitive_calls": 1,
+        "calls": 1,
+        "own_seconds": 0.00018929,
+        "cumulative_seconds": 0.321642666
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/excel/_base.py",
+        "line": 451,
+        "function": "read_excel",
+        "primitive_calls": 1,
+        "calls": 1,
+        "own_seconds": 9.459e-06,
+        "cumulative_seconds": 0.306260125
+      },
+      {
+        "file": "/Users/evi/Documents/ChatGPT/Double Descent/src/dd_equity/financial.py",
+        "line": 14,
+        "function": "select_penalty",
+        "primitive_calls": 1296,
+        "calls": 1296,
+        "own_seconds": 0.004287608,
+        "cumulative_seconds": 0.28508439900000004
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/scipy/linalg/_decomp_svd.py",
+        "line": 13,
+        "function": "svd",
+        "primitive_calls": 2592,
+        "calls": 2592,
+        "own_seconds": 0.223039542,
+        "cumulative_seconds": 0.24260750500000003
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/util/_decorators.py",
+        "line": 325,
+        "function": "wrapper",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 7.625000000000001e-06,
+        "cumulative_seconds": 0.23823608400000001
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/core/generic.py",
+        "line": 3819,
+        "function": "to_csv",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 3.5749e-05,
+        "cumulative_seconds": 0.23822837500000002
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/formats/format.py",
+        "line": 965,
+        "function": "to_csv",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 1.5e-05,
+        "cumulative_seconds": 0.238106583
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/formats/csvs.py",
+        "line": 246,
+        "function": "save",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 1.5874e-05,
+        "cumulative_seconds": 0.23737775000000003
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/formats/csvs.py",
+        "line": 272,
+        "function": "_save",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 3.3350000000000003e-06,
+        "cumulative_seconds": 0.236173459
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/formats/csvs.py",
+        "line": 305,
+        "function": "_save_body",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 0.001244751,
+        "cumulative_seconds": 0.236118125
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/formats/csvs.py",
+        "line": 315,
+        "function": "_save_chunk",
+        "primitive_calls": 3,
+        "calls": 3,
+        "own_seconds": 0.035029271,
+        "cumulative_seconds": 0.23485683300000001
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/excel/_base.py",
+        "line": 1576,
+        "function": "parse",
+        "primitive_calls": 1,
+        "calls": 1,
+        "own_seconds": 6.625e-06,
+        "cumulative_seconds": 0.213750042
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/excel/_base.py",
+        "line": 719,
+        "function": "parse",
+        "primitive_calls": 1,
+        "calls": 1,
+        "own_seconds": 3.1082000000000005e-05,
+        "cumulative_seconds": 0.21374341700000002
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/excel/_openpyxl.py",
+        "line": 607,
+        "function": "get_sheet_data",
+        "primitive_calls": 1,
+        "calls": 1,
+        "own_seconds": 0.0017363080000000002,
+        "cumulative_seconds": 0.210014375
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/_read_only.py",
+        "line": 60,
+        "function": "_cells_by_row",
+        "primitive_calls": 1862,
+        "calls": 1862,
+        "own_seconds": 0.0010369770000000001,
+        "cumulative_seconds": 0.17057474
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/openpyxl/worksheet/_reader.py",
+        "line": 125,
+        "function": "parse",
+        "primitive_calls": 1862,
+        "calls": 1862,
+        "own_seconds": 0.009673039000000001,
+        "cumulative_seconds": 0.145655126
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/core/internals/managers.py",
+        "line": 317,
+        "function": "apply",
+        "primitive_calls": 15,
+        "calls": 15,
+        "own_seconds": 0.00010167000000000001,
+        "cumulative_seconds": 0.116360584
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/core/indexes/base.py",
+        "line": 7836,
+        "function": "get_values_for_csv",
+        "primitive_calls": 15,
+        "calls": 15,
+        "own_seconds": 0.000274824,
+        "cumulative_seconds": 0.115441499
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/core/frame.py",
+        "line": 1404,
+        "function": "_get_values_for_csv",
+        "primitive_calls": 3,
+        "calls": 3,
+        "own_seconds": 1.0376e-05,
+        "cumulative_seconds": 0.11505158400000001
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/core/internals/managers.py",
+        "line": 478,
+        "function": "get_values_for_csv",
+        "primitive_calls": 3,
+        "calls": 3,
+        "own_seconds": 5.75e-06,
+        "cumulative_seconds": 0.11501741700000001
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/core/internals/blocks.py",
+        "line": 801,
+        "function": "get_values_for_csv",
+        "primitive_calls": 10,
+        "calls": 10,
+        "own_seconds": 2.3209e-05,
+        "cumulative_seconds": 0.114952708
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/formats/format.py",
+        "line": 1343,
+        "function": "get_result_as_array",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 4.667e-06,
+        "cumulative_seconds": 0.099730333
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/formats/format.py",
+        "line": 1397,
+        "function": "format_values_with",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 0.00010312500000000001,
+        "cumulative_seconds": 0.099725666
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/formats/format.py",
+        "line": 1349,
+        "function": "format_with_na_rep",
+        "primitive_calls": 2,
+        "calls": 2,
+        "own_seconds": 0.000559834,
+        "cumulative_seconds": 0.09961204200000001
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/excel/_base.py",
+        "line": 1507,
+        "function": "__init__",
+        "primitive_calls": 1,
+        "calls": 1,
+        "own_seconds": 1.0873e-05,
+        "cumulative_seconds": 0.092475125
+      },
+      {
+        "file": "<frozen importlib._bootstrap>",
+        "line": 1002,
+        "function": "_find_and_load",
+        "primitive_calls": 6,
+        "calls": 226,
+        "own_seconds": 0.0005218180000000001,
+        "cumulative_seconds": 0.09241220900000001
+      },
+      {
+        "file": "<frozen importlib._bootstrap>",
+        "line": 967,
+        "function": "_find_and_load_unlocked",
+        "primitive_calls": 6,
+        "calls": 226,
+        "own_seconds": 0.000380746,
+        "cumulative_seconds": 0.09232074800000001
+      },
+      {
+        "file": "/Users/evi/Library/Python/3.9/lib/python/site-packages/pandas/io/excel/_openpyxl.py",
+        "line": 534,
+        "function": "__init__",
+        "primitive_calls": 1,
+        "calls": 1,
+        "own_seconds": 2.9590000000000004e-06,
+        "cumulative_seconds": 0.09199341700000001
+      }
+    ]
+  },
+  "max_prediction_abs_difference": 2.609024107869118e-15,
+  "checks_passed": true
+}

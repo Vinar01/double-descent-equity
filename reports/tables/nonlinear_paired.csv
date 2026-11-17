@@ -1,0 +1,2 @@
+comparison,datasets,mean_mse_difference,ci_low,ci_high,test_bank
+"RFFP256 minus linear, fixed lambda0.01",20,-0.450966199107729,-0.5051095051956209,-0.3968228930198371,"fixed independent2048, conditional training-draw CI; not market evidence"

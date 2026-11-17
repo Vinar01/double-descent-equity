@@ -1,0 +1,11 @@
+{
+  "script_sha256": "45fa2312be1ea5bc4f32c23f9b0bb24d7c0dc71813c93e568352499d36fe56f5",
+  "table_sha256": {
+    "nonlinear_paired.csv": "785e417ac63aa411c56354c98e09d8f8a7304f52848c4390b6f0bf6a5372366f",
+    "common_period.csv": "80cd69ee115b7795b6b6a223a01e312bfee5a54364094c675697009324b60a06",
+    "published_comparison.csv": "0e99f741539fa9e30d403d662ba0294fcf72506fb70546191008da5d362d20df",
+    "robustness_results.csv": "79a881fef9aa3511eb56acb89550c68750f7f0f61900ff1b571e68a31881ee03",
+    "key_historical_results.csv": "ea22960e30fdff1d6d437c781f71973a44959a237439d8b01ceaab1e42521df3"
+  },
+  "selection": "Prespecified illustrative P600 CV models, not best OOS configuration. Full grids retained in artifact summaries."
+}

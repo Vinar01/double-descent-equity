@@ -1,0 +1,45 @@
+{
+  "input_sha256": "c839bbd8bc38c6940b8f80c49d5e97a3047831c7f83e493c5b006bc9b68113a9",
+  "script_sha256": "712254b4d131311a6113361c86605bf67916d25fcd79dedd2c4c5cea0dbad82d",
+  "config": {
+    "name": "historical_small",
+    "data": "data/raw/PredictorData2025.xlsx",
+    "end": "2020-12-31",
+    "start": "2018-01-01",
+    "holdout_start": "2019-01-01",
+    "inflation_lag": 1,
+    "windows": [
+      12,
+      60
+    ],
+    "features": [
+      2,
+      12,
+      24,
+      120
+    ],
+    "lambdas": [
+      0,
+      0.001,
+      1,
+      1000,
+      1000000000
+    ],
+    "seeds": [
+      11,
+      29
+    ],
+    "bandwidth": 2,
+    "intercepts": [
+      false,
+      true
+    ],
+    "validation": true,
+    "mode": "rolling",
+    "bootstrap_reps": 99,
+    "block": 6,
+    "output": "artifacts/historical_small"
+  },
+  "bootstrap_seed": 1701,
+  "interpretation": "Paired moving-block marginal exploratory intervals, no multiple-comparison discovery claims; regime inference descriptive."
+}

@@ -1,0 +1,95 @@
+{
+  "config": {
+    "name": "strict_lag_2021_2025_extension",
+    "data": "data/raw/PredictorData2025.xlsx",
+    "end": "2025-12-31",
+    "holdout_start": "2021-01-01",
+    "inflation_lag": 1,
+    "windows": [
+      12,
+      60,
+      120
+    ],
+    "features": [
+      240,
+      600
+    ],
+    "lambdas": [
+      0,
+      0.001,
+      0.1,
+      1,
+      10,
+      1000,
+      1000000000
+    ],
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "bandwidth": 2,
+    "intercepts": [
+      false,
+      true
+    ],
+    "validation": true,
+    "mode": "rolling",
+    "bootstrap_reps": 499,
+    "block": 12,
+    "output": "artifacts/holdout2021",
+    "start": "2021-01-01"
+  },
+  "git_commit": "cebdec7675a3faff135c00421ec9e0fea85410d5",
+  "git_dirty": true,
+  "source_sha256": {
+    "src/dd_equity/synthetic.py": "6d8bc91c5ac4912b0a13fd6b7d7f0410d4bd19469fb6f8539a5cb712c169bf7c",
+    "src/dd_equity/evaluation.py": "1f133babd8a805ff09957509f5fade8d4e95ce0b1a8945cb5367a384ffa77b9d",
+    "src/dd_equity/__init__.py": "fe3be4b027fce2267028f1baeaf488ba82fc80ab77f7bb2f6767b64470657c92",
+    "src/dd_equity/features.py": "90f19293d6c741451cf794f2d5b63b09011cea954135f198197db1dabea77513",
+    "src/dd_equity/financial.py": "1cdf60db5646c181e7a38a148cab2c434fb08698c39a32fd61840979f07dd946",
+    "src/dd_equity/provenance.py": "5413a6fbc2e19a14a88e0fdf96cb6bca1f67b624e68e1acfab9d7ad6764bc7f3",
+    "src/dd_equity/data.py": "b44da56e0a6d517618cf15318a86c5726ed6619073b195d66e9f9c89690b0e6c",
+    "src/dd_equity/numerics.py": "b0fe6d43455471dbd38791ca377c676e200634945e2cadaedc8a3ac8d8cf053b"
+  },
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "cpu_count": 10,
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4",
+    "statsmodels": "0.14.6",
+    "openpyxl": "3.1.5"
+  },
+  "started_utc": "2026-11-17T20:51:23.945156+00:00",
+  "finished_utc": "2026-11-17T20:51:33.586771+00:00",
+  "artifact_sha256": {
+    "aligned_data.csv.gz": "c33842ba548110d75036532982bf4f40f8862b8a82d66d5bf9ad06cf52b504bb",
+    "forecasts.csv.gz": "3726aa057bfe4aea7911ae281dfd1fcee6520b8cf1f43e4bc214b90df8d94341"
+  },
+  "data_sha256": "8d210b779442a5a9206702060aac67c1de4283186c0f167ebdb4488d149be872",
+  "elapsed_seconds": 9.598520790999999,
+  "first_target": "1930-01-31",
+  "last_target": "2025-12-31",
+  "n_aligned": 1152,
+  "forecast_rows": 21060,
+  "predictors": [
+    "dfy",
+    "infl",
+    "svar",
+    "de",
+    "lty",
+    "tms",
+    "tbl",
+    "dfr",
+    "dp",
+    "dy",
+    "ltr",
+    "ep",
+    "bm",
+    "ntis",
+    "lag_return"
+  ]
+}

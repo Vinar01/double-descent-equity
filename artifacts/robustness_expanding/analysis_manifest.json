@@ -1,0 +1,45 @@
+{
+  "input_sha256": "224d0d5edd1c3819febf3828e335d6570a8479bac3a36e86c14f38111b027b31",
+  "script_sha256": "5e0127e20e7ed8dd24926ae824305d4ce11235815c1b6f659384a67ecb3f6294",
+  "evaluation_sha256": "a6eba41bbfd0dac58a3a353b78e6f5a18b6bba71cf14ddd286f1bd855bca9943",
+  "config": {
+    "name": "expanding",
+    "data": "data/raw/PredictorData2025.xlsx",
+    "end": "2020-12-31",
+    "holdout_start": "2001-01-01",
+    "inflation_lag": 0,
+    "windows": [
+      120
+    ],
+    "features": [
+      24
+    ],
+    "lambdas": [
+      0,
+      0.001,
+      0.1,
+      1,
+      10,
+      1000,
+      1000000000
+    ],
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "bandwidth": 2,
+    "intercepts": [
+      false,
+      true
+    ],
+    "validation": true,
+    "mode": "expanding",
+    "bootstrap_reps": 499,
+    "block": 12,
+    "output": "artifacts/robustness_expanding",
+    "start": "1980-01-01"
+  },
+  "bootstrap_seed": 1701,
+  "interpretation": "Paired moving-block marginal exploratory intervals, no multiple-comparison discovery claims; regime inference descriptive."
+}

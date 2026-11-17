@@ -1,0 +1,74 @@
+[
+  {
+    "experiment": "historical_medium",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 7182
+  },
+  {
+    "experiment": "historical_large_p",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 522
+  },
+  {
+    "experiment": "holdout2021",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 1908
+  },
+  {
+    "experiment": "robustness_inflation_lag",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 1242
+  },
+  {
+    "experiment": "robustness_bandwidth1",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 1242
+  },
+  {
+    "experiment": "robustness_bandwidth4",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 1242
+  },
+  {
+    "experiment": "robustness_no_lag_return",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 1242
+  },
+  {
+    "experiment": "robustness_expanding",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 555
+  },
+  {
+    "experiment": "robustness_fixed",
+    "input_verified": true,
+    "analysis_verified": true,
+    "evaluation_verified": true,
+    "ha_degenerate_alpha_suppressed": true,
+    "summary_rows": 555
+  }
+]

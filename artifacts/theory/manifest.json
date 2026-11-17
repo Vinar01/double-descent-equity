@@ -1,0 +1,57 @@
+{
+  "config": {
+    "returns": [
+      0.01,
+      0.02,
+      -0.01,
+      -0.02
+    ],
+    "forecasts": {
+      "A": [
+        0.01,
+        0.02,
+        -0.01,
+        -0.02
+      ],
+      "B": [
+        0.015,
+        0.015,
+        -0.015,
+        -0.015
+      ]
+    },
+    "weight_rule": "w=forecast",
+    "cost": 0,
+    "sample_sd_ddof": 1
+  },
+  "git_commit": "cebdec7675a3faff135c00421ec9e0fea85410d5",
+  "git_dirty": true,
+  "source_sha256": {
+    "src/dd_equity/synthetic.py": "6d8bc91c5ac4912b0a13fd6b7d7f0410d4bd19469fb6f8539a5cb712c169bf7c",
+    "src/dd_equity/evaluation.py": "1f133babd8a805ff09957509f5fade8d4e95ce0b1a8945cb5367a384ffa77b9d",
+    "src/dd_equity/__init__.py": "fe3be4b027fce2267028f1baeaf488ba82fc80ab77f7bb2f6767b64470657c92",
+    "src/dd_equity/features.py": "90f19293d6c741451cf794f2d5b63b09011cea954135f198197db1dabea77513",
+    "src/dd_equity/financial.py": "1cdf60db5646c181e7a38a148cab2c434fb08698c39a32fd61840979f07dd946",
+    "src/dd_equity/provenance.py": "5413a6fbc2e19a14a88e0fdf96cb6bca1f67b624e68e1acfab9d7ad6764bc7f3",
+    "src/dd_equity/data.py": "b44da56e0a6d517618cf15318a86c5726ed6619073b195d66e9f9c89690b0e6c",
+    "src/dd_equity/numerics.py": "b0fe6d43455471dbd38791ca377c676e200634945e2cadaedc8a3ac8d8cf053b"
+  },
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "cpu_count": 10,
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4",
+    "statsmodels": "0.14.6",
+    "openpyxl": "3.1.5"
+  },
+  "started_utc": "2026-11-17T20:31:56.105044+00:00",
+  "finished_utc": "2026-11-17T20:31:56.163677+00:00",
+  "artifact_sha256": {
+    "economic_counterexample.csv": "faf6b4ef11a15dc1b331e441cf495b49c175e1f3b463a2948be7491c605d0c0c"
+  },
+  "classification": "deterministic mathematical counterexample; not financial evidence",
+  "reproduction": "Evaluate mean((r-f)**2), mean(r*f), std(r*f,ddof=1), mean(r*f)/std(r*f,ddof=1) on stored arrays."
+}

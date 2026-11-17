@@ -1,0 +1,151 @@
+{
+  "config": {
+    "n_values": [
+      16,
+      32
+    ],
+    "p_ratios": [
+      0.0625,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      0.875,
+      0.9375,
+      0.96875,
+      1,
+      1.03125,
+      1.0625,
+      1.125,
+      1.25,
+      1.5,
+      2,
+      3,
+      4
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "test_seed": 901177,
+    "test_size": 512,
+    "signal_support": 16,
+    "signal_variance": 1.0,
+    "noise_variances": [
+      0.25
+    ],
+    "lambdas": [
+      0,
+      0.01,
+      0.1
+    ],
+    "spectral_n": 32,
+    "spectral_noise_variance": 0.25,
+    "spectral_lambdas": [
+      0,
+      0.1
+    ],
+    "null_lambdas": [
+      0,
+      0.01,
+      1.0,
+      1000.0
+    ],
+    "rff_ratios": [
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      0.9375,
+      0.96875,
+      1.0,
+      1.03125,
+      1.0625,
+      1.25,
+      1.5,
+      2,
+      3,
+      4
+    ],
+    "rff_bandwidth": 1.0,
+    "nonlinear_noise_variance": 0.25,
+    "nonlinear_lambdas": [
+      0,
+      0.01,
+      0.1
+    ],
+    "temporal": {
+      "n": 32,
+      "length": 80,
+      "seeds": [
+        0,
+        1
+      ],
+      "p_values": [
+        4,
+        16,
+        32,
+        64
+      ],
+      "lambdas": [
+        0,
+        0.1
+      ]
+    }
+  },
+  "git_commit": "d405c2eb3276b02a70c8f5d5b58880142940af36",
+  "git_dirty": true,
+  "source_sha256": {
+    "src/dd_equity/synthetic.py": "0899e034283484c07f6a7de2792c1dd53296c07e207d682fa4603e3e47ed00c2",
+    "src/dd_equity/evaluation.py": "1f133babd8a805ff09957509f5fade8d4e95ce0b1a8945cb5367a384ffa77b9d",
+    "src/dd_equity/__init__.py": "fe3be4b027fce2267028f1baeaf488ba82fc80ab77f7bb2f6767b64470657c92",
+    "src/dd_equity/features.py": "90f19293d6c741451cf794f2d5b63b09011cea954135f198197db1dabea77513",
+    "src/dd_equity/financial.py": "1cdf60db5646c181e7a38a148cab2c434fb08698c39a32fd61840979f07dd946",
+    "src/dd_equity/provenance.py": "5413a6fbc2e19a14a88e0fdf96cb6bca1f67b624e68e1acfab9d7ad6764bc7f3",
+    "src/dd_equity/data.py": "b681065e19d717abdb1da673345659fb4b99ba223119d392831f80c5e665d59a",
+    "src/dd_equity/numerics.py": "b0fe6d43455471dbd38791ca377c676e200634945e2cadaedc8a3ac8d8cf053b"
+  },
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "cpu_count": 10,
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4",
+    "statsmodels": "0.14.6",
+    "openpyxl": "3.1.5"
+  },
+  "started_utc": "2026-11-17T20:28:44.911822+00:00",
+  "finished_utc": "2026-11-17T20:28:45.720183+00:00",
+  "artifact_sha256": {
+    "summary.csv": "d2b0c977241b3ee58495fa6b3eba42cde47dfde9719a8c55a880b510c599c1c6",
+    "config.json": "6c43b16db099cf8d39567eca1d943ac13c37147d8cb37a3595fd269454b4235b",
+    "raw.csv": "ac2696ece64791e5e2799de5af6a3e65fa3d0d6b4a8fb5673c3f73e95868b93c",
+    "bias_variance.csv": "16149b706141604935113a5eafebdcd7484f8396839e407bc54b4ab93b25f8c6",
+    "temporal_predictions.csv.gz": "d8e11e687412ccd34925996ef1cdfb389c7483b1de4c6d08f2c186bc0ae774f1"
+  },
+  "experiment_type": "synthetic_only",
+  "timings_seconds": {
+    "A1_A2_nested": 0.03249483400000003,
+    "A3_A4_spectral": 0.049054875,
+    "A5_null": 0.010988541000000018,
+    "A6_nonlinear": 0.024234458000000014,
+    "A7_temporal": 0.3015207919999999
+  },
+  "static_test_bank": "independent common fixed bank; MCSE conditional on that bank",
+  "bias_variance": "random training data plus random features for A6; finite-ensemble population divisor S",
+  "normalization": "loss / n + lambda ||beta||^2; paired RFF / sqrt(P/2)",
+  "moment_warning": "No finite expected Gaussian noise risk at uncentered P=N-1,N,N+1; sample MCSE there is descriptive only.",
+  "dgp_notes": {
+    "A1_A2": "Fixed ambient isotropic DGP, nested observed coordinates; omitted-signal variance saved.",
+    "A3_A4": "Matched full-feature DGP per P. Fixed predictive signal variance; coefficient norm changes with alignment. High alignment A3 supplies A4's comparison.",
+    "A5": "Independent Gaussian outcomes; true conditional mean zero; explicit intercept and strong shrinkage ablation.",
+    "A6": "Five Gaussian inputs; fixed sin/quadratic/interaction signal; output weights fitted; projections fixed per seed and nested across P.",
+    "A7": "Rolling chronological one-step prediction of synthetic observations; structural break, rotating coefficients, and noise volatility shift. Not financial evidence."
+  }
+}

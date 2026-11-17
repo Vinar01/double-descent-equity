@@ -1,0 +1,46 @@
+{
+  "input_sha256": "5fbb4438dc22b1b295ffe74d33b8d5f0d891c1d5883e874d8c541eeaa7b53014",
+  "script_sha256": "5e0127e20e7ed8dd24926ae824305d4ce11235815c1b6f659384a67ecb3f6294",
+  "evaluation_sha256": "a6eba41bbfd0dac58a3a353b78e6f5a18b6bba71cf14ddd286f1bd855bca9943",
+  "config": {
+    "name": "bandwidth1",
+    "data": "data/raw/PredictorData2025.xlsx",
+    "end": "2020-12-31",
+    "holdout_start": "2001-01-01",
+    "inflation_lag": 0,
+    "windows": [
+      12
+    ],
+    "features": [
+      12,
+      240,
+      600
+    ],
+    "lambdas": [
+      0,
+      0.001,
+      0.1,
+      1,
+      10,
+      1000,
+      1000000000
+    ],
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "bandwidth": 1,
+    "intercepts": [
+      false,
+      true
+    ],
+    "validation": true,
+    "mode": "rolling",
+    "bootstrap_reps": 499,
+    "block": 12,
+    "output": "artifacts/robustness_bandwidth1"
+  },
+  "bootstrap_seed": 1701,
+  "interpretation": "Paired moving-block marginal exploratory intervals, no multiple-comparison discovery claims; regime inference descriptive."
+}

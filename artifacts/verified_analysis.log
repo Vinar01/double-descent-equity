@@ -1,0 +1,9 @@
+(7182, 53) artifacts/historical_medium/summary.csv
+(522, 53) artifacts/historical_large_p/summary.csv
+(1908, 53) artifacts/holdout2021/summary.csv
+(1242, 53) artifacts/robustness_inflation_lag/summary.csv
+(1242, 53) artifacts/robustness_bandwidth1/summary.csv
+(1242, 53) artifacts/robustness_bandwidth4/summary.csv
+(1242, 53) artifacts/robustness_no_lag_return/summary.csv
+(555, 53) artifacts/robustness_expanding/summary.csv
+(555, 53) artifacts/robustness_fixed/summary.csv

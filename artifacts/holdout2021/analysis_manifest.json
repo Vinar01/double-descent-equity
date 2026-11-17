@@ -1,0 +1,48 @@
+{
+  "input_sha256": "3726aa057bfe4aea7911ae281dfd1fcee6520b8cf1f43e4bc214b90df8d94341",
+  "script_sha256": "5e0127e20e7ed8dd24926ae824305d4ce11235815c1b6f659384a67ecb3f6294",
+  "evaluation_sha256": "a6eba41bbfd0dac58a3a353b78e6f5a18b6bba71cf14ddd286f1bd855bca9943",
+  "config": {
+    "name": "strict_lag_2021_2025_extension",
+    "data": "data/raw/PredictorData2025.xlsx",
+    "end": "2025-12-31",
+    "holdout_start": "2021-01-01",
+    "inflation_lag": 1,
+    "windows": [
+      12,
+      60,
+      120
+    ],
+    "features": [
+      240,
+      600
+    ],
+    "lambdas": [
+      0,
+      0.001,
+      0.1,
+      1,
+      10,
+      1000,
+      1000000000
+    ],
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "bandwidth": 2,
+    "intercepts": [
+      false,
+      true
+    ],
+    "validation": true,
+    "mode": "rolling",
+    "bootstrap_reps": 499,
+    "block": 12,
+    "output": "artifacts/holdout2021",
+    "start": "2021-01-01"
+  },
+  "bootstrap_seed": 1701,
+  "interpretation": "Paired moving-block marginal exploratory intervals, no multiple-comparison discovery claims; regime inference descriptive."
+}

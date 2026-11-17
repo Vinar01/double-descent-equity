@@ -1,0 +1,3 @@
+source,metric,published_rounded,independent_reduced,difference_from_rounded
+KMZ JoF2024 TableI PanelA p495,variance_score_r2,0.006,0.0061290127972981,0.00012901279729809947
+KMZ JoF2024 TableI PanelA p495,ensemble_annual_sharpe,0.47,0.4710817583854662,0.0010817583854662027

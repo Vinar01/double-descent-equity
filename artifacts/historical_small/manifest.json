@@ -1,0 +1,92 @@
+{
+  "config": {
+    "name": "historical_small",
+    "data": "data/raw/PredictorData2025.xlsx",
+    "end": "2020-12-31",
+    "start": "2018-01-01",
+    "holdout_start": "2019-01-01",
+    "inflation_lag": 1,
+    "windows": [
+      12,
+      60
+    ],
+    "features": [
+      2,
+      12,
+      24,
+      120
+    ],
+    "lambdas": [
+      0,
+      0.001,
+      1,
+      1000,
+      1000000000
+    ],
+    "seeds": [
+      11,
+      29
+    ],
+    "bandwidth": 2,
+    "intercepts": [
+      false,
+      true
+    ],
+    "validation": true,
+    "mode": "rolling",
+    "bootstrap_reps": 99,
+    "block": 6,
+    "output": "artifacts/historical_small"
+  },
+  "git_commit": "d405c2eb3276b02a70c8f5d5b58880142940af36",
+  "git_dirty": true,
+  "source_sha256": {
+    "src/dd_equity/evaluation.py": "1f133babd8a805ff09957509f5fade8d4e95ce0b1a8945cb5367a384ffa77b9d",
+    "src/dd_equity/__init__.py": "fe3be4b027fce2267028f1baeaf488ba82fc80ab77f7bb2f6767b64470657c92",
+    "src/dd_equity/features.py": "90f19293d6c741451cf794f2d5b63b09011cea954135f198197db1dabea77513",
+    "src/dd_equity/financial.py": "266472c24fe8e1478acedca1cc80c3ae6502d6b5142add9af04b63fd3547e084",
+    "src/dd_equity/provenance.py": "5413a6fbc2e19a14a88e0fdf96cb6bca1f67b624e68e1acfab9d7ad6764bc7f3",
+    "src/dd_equity/data.py": "b681065e19d717abdb1da673345659fb4b99ba223119d392831f80c5e665d59a",
+    "src/dd_equity/numerics.py": "b0fe6d43455471dbd38791ca377c676e200634945e2cadaedc8a3ac8d8cf053b"
+  },
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "cpu_count": 10,
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4",
+    "statsmodels": "0.14.6",
+    "openpyxl": "3.1.5"
+  },
+  "started_utc": "2026-11-17T20:20:59.782849+00:00",
+  "finished_utc": "2026-11-17T20:21:00.790401+00:00",
+  "artifact_sha256": {
+    "aligned_data.csv.gz": "c5c2218a7ce6eb4f95746b6284ee8101f0adbbb8a5a088bb23f620f12f60a89d",
+    "forecasts.csv.gz": "c839bbd8bc38c6940b8f80c49d5e97a3047831c7f83e493c5b006bc9b68113a9"
+  },
+  "data_sha256": "8d210b779442a5a9206702060aac67c1de4283186c0f167ebdb4488d149be872",
+  "elapsed_seconds": 0.954394333,
+  "first_target": "1930-01-31",
+  "last_target": "2020-12-31",
+  "n_aligned": 1092,
+  "forecast_rows": 8136,
+  "predictors": [
+    "dfy",
+    "infl",
+    "svar",
+    "de",
+    "lty",
+    "tms",
+    "tbl",
+    "dfr",
+    "dp",
+    "dy",
+    "ltr",
+    "ep",
+    "bm",
+    "ntis",
+    "lag_return"
+  ]
+}

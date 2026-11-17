@@ -1,0 +1,98 @@
+{
+  "n_values": [
+    16,
+    32
+  ],
+  "p_ratios": [
+    0.0625,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    0.9375,
+    0.96875,
+    1,
+    1.03125,
+    1.0625,
+    1.125,
+    1.25,
+    1.5,
+    2,
+    3,
+    4
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_seed": 901177,
+  "test_size": 512,
+  "signal_support": 16,
+  "signal_variance": 1.0,
+  "noise_variances": [
+    0.25
+  ],
+  "lambdas": [
+    0,
+    0.01,
+    0.1
+  ],
+  "spectral_n": 32,
+  "spectral_noise_variance": 0.25,
+  "spectral_lambdas": [
+    0,
+    0.1
+  ],
+  "null_lambdas": [
+    0,
+    0.01,
+    1.0,
+    1000.0
+  ],
+  "rff_ratios": [
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    0.75,
+    0.9375,
+    0.96875,
+    1.0,
+    1.03125,
+    1.0625,
+    1.25,
+    1.5,
+    2,
+    3,
+    4
+  ],
+  "rff_bandwidth": 1.0,
+  "nonlinear_noise_variance": 0.25,
+  "nonlinear_lambdas": [
+    0,
+    0.01,
+    0.1
+  ],
+  "temporal": {
+    "n": 32,
+    "length": 80,
+    "seeds": [
+      0,
+      1
+    ],
+    "p_values": [
+      4,
+      16,
+      32,
+      64
+    ],
+    "lambdas": [
+      0,
+      0.1
+    ]
+  }
+}

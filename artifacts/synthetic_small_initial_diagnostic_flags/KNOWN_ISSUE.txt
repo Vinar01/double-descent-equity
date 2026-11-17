@@ -1,0 +1,1 @@
+Initial small run preserved. Positive-penalty rows incorrectly marked theory_moment_diverges near P=N; source fixed before medium execution. Measured losses are unchanged. Use artifacts/synthetic_small for corrected rerun.

@@ -1,0 +1,12 @@
+{
+  "pdf": "output/pdf/research_report.pdf",
+  "pages": 22,
+  "pdf_sha256": "49ffcd08110b446e66eb3a3208585c58ebc8b6d2d665829215c605d8dd573c22",
+  "source_sha256": "a8fcb9cc9a3b10a25d4c287587827412eee94e15000f7fba9579a1ebc51e5cbe",
+  "renderer_sha256": "481b0dcd5c08313c866242aa356c09055507ae5a9b650e97524458b3f2b0743f",
+  "equation_renderer_sha256": "f92aa24ad27c32b041a9ac79c5b68ef3e471cd021821e9b2c79ce77099ebf201",
+  "visual_review": "All22 final Poppler-rendered pages reviewed in contact sheets; individual mathematical/table pages and centering plot inspected. No clipping, overlap, missing glyphs or broken table layouts observed. Widow control applied; inline and display equations rendered at consistent point sizes.",
+  "unique_rendered_equations": 80,
+  "full_display_plus_inline_occurrences": 87,
+  "status": "passed"
+}

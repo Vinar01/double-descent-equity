@@ -1,0 +1,112 @@
+{
+  "config": {
+    "name": "historical_predictor_block_placebo",
+    "data": "data/raw/PredictorData2025.xlsx",
+    "start": "1980-01-01",
+    "end": "2020-12-31",
+    "inflation_lag": 0,
+    "window": 12,
+    "p": 240,
+    "bandwidth": 2,
+    "rf_seeds": [
+      11,
+      29,
+      47
+    ],
+    "null_seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "intercepts": [
+      false,
+      true
+    ],
+    "fixed_lambda": 1000,
+    "lambdas": [
+      0,
+      0.001,
+      0.1,
+      1,
+      10,
+      1000,
+      1000000000
+    ],
+    "output": "artifacts/placebo"
+  },
+  "git_commit": "cebdec7675a3faff135c00421ec9e0fea85410d5",
+  "git_dirty": true,
+  "source_sha256": {
+    "src/dd_equity/synthetic.py": "6d8bc91c5ac4912b0a13fd6b7d7f0410d4bd19469fb6f8539a5cb712c169bf7c",
+    "src/dd_equity/evaluation.py": "1f133babd8a805ff09957509f5fade8d4e95ce0b1a8945cb5367a384ffa77b9d",
+    "src/dd_equity/__init__.py": "fe3be4b027fce2267028f1baeaf488ba82fc80ab77f7bb2f6767b64470657c92",
+    "src/dd_equity/features.py": "90f19293d6c741451cf794f2d5b63b09011cea954135f198197db1dabea77513",
+    "src/dd_equity/financial.py": "1cdf60db5646c181e7a38a148cab2c434fb08698c39a32fd61840979f07dd946",
+    "src/dd_equity/provenance.py": "5413a6fbc2e19a14a88e0fdf96cb6bca1f67b624e68e1acfab9d7ad6764bc7f3",
+    "src/dd_equity/data.py": "b44da56e0a6d517618cf15318a86c5726ed6619073b195d66e9f9c89690b0e6c",
+    "src/dd_equity/numerics.py": "b0fe6d43455471dbd38791ca377c676e200634945e2cadaedc8a3ac8d8cf053b"
+  },
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "cpu_count": 10,
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4",
+    "statsmodels": "0.14.6",
+    "openpyxl": "3.1.5"
+  },
+  "started_utc": "2026-11-17T20:33:02.239022+00:00",
+  "finished_utc": "2026-11-17T20:33:33.848610+00:00",
+  "artifact_sha256": {
+    "null_quantiles.csv": "7ac28b0228f3302615040a0ec3e63799f02215cfcca186824299962711286e29",
+    "run.log": "33fab7b024e1f5ccb6a3e1da28a99654d11705bfdfe46a76fe6dc9f9586c6ca6",
+    "draw_metrics.csv": "66e4f68550106e8b9f4c73b9c3753f448030fe9d833a8fe91d2ab935322324d6",
+    "donor_paths.csv.gz": "b6218e790fff09e75ec37dd44194020b62b0979d5a71409c875f54a8fd091c9c",
+    "self_tests.json": "e7d18c6337a231570ef27ec4e3c60350901856010a635c253fa94da20e5bcc31",
+    "ensemble_forecasts.csv.gz": "db4a27c0724c1bd20aa7e9f016f556e4ce40fc4c35fcd44593742ae7ff5b9062",
+    ".gitignore": "e6bd77d2852db8bea064332df771793f60f19347ef90f6c047c1dbedfe408d92",
+    "forecasts.csv.gz": "e2a31482a3804b4cb3f9a89c0d5151402a5902d70bd17246db69f90ff22112cc"
+  },
+  "data_sha256": "8d210b779442a5a9206702060aac67c1de4283186c0f167ebdb4488d149be872",
+  "script_sha256": "6cfe133bd1a5bdc9febf53ddc95711b58ace0d198bdbd87b5860d1a9d22b527c",
+  "n_target_dates": 492,
+  "first_target": "1980-01-31",
+  "last_target": "2020-12-31",
+  "null_draws": 20,
+  "forecast_rows": 123984,
+  "elapsed_seconds": 31.549566667000004,
+  "self_tests": {
+    "status": "passed",
+    "contracts": [
+      "donor ends strictly before response training",
+      "exclusive donor boundary",
+      "donor contiguity and next-feature alignment",
+      "same donor under fixed seed",
+      "earlier draws independent of future target list",
+      "forecasts unchanged under future predictor mutation",
+      "intercept restores current response mean irrespective of donor features"
+    ],
+    "test_cases": 7
+  },
+  "donor_invariant": "b+N < t-N; donor test feature strictly precedes response training window",
+  "interpretation": "Exploratory historical-prefix local-dependence placebo; not investable and not an exact randomization p-value"
+}
