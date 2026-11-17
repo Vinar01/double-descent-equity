@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+data/raw/
+data/processed/
+artifacts/sources/
+artifacts/reference_code/
+tmp/
+artifacts/mpl/
