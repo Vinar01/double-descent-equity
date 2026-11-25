@@ -1,0 +1,535 @@
+{
+  "Ridge as a spectral filter": {
+    "kind": "chart",
+    "chartType": "line",
+    "categories": [
+      "0.01",
+      "0.1",
+      "1",
+      "10",
+      "100"
+    ],
+    "series": [
+      {
+        "name": "a=0.1",
+        "values": [
+          0.09090909090909091,
+          0.5,
+          0.9090909090909091,
+          0.9900990099009901,
+          0.999000999000999
+        ]
+      },
+      {
+        "name": "a=1",
+        "values": [
+          0.009900990099009901,
+          0.09090909090909091,
+          0.5,
+          0.9090909090909091,
+          0.9900990099009901
+        ]
+      },
+      {
+        "name": "a=10",
+        "values": [
+          0.000999000999000999,
+          0.009900990099009901,
+          0.09090909090909091,
+          0.5,
+          0.9090909090909091
+        ]
+      }
+    ],
+    "caption": "Sample eigenvalue s² on a logarithmically spaced category grid. a=Nλ.",
+    "ytitle": "Shrinkage factor"
+  },
+  "Kernel similarity": {
+    "kind": "chart",
+    "chartType": "line",
+    "categories": [
+      "0",
+      "0.5",
+      "1",
+      "1.5",
+      "2",
+      "2.5",
+      "3"
+    ],
+    "series": [
+      {
+        "name": "ℓ=0.5",
+        "values": [
+          1.0,
+          0.6065306597126334,
+          0.1353352832366127,
+          0.011108996538242306,
+          0.00033546262790251185,
+          3.726653172078671e-06,
+          1.522997974471263e-08
+        ]
+      },
+      {
+        "name": "ℓ=1",
+        "values": [
+          1.0,
+          0.8824969025845955,
+          0.6065306597126334,
+          0.32465246735834974,
+          0.1353352832366127,
+          0.04393693362340742,
+          0.011108996538242306
+        ]
+      },
+      {
+        "name": "ℓ=2",
+        "values": [
+          1.0,
+          0.9692332344763441,
+          0.8824969025845955,
+          0.7548396019890073,
+          0.6065306597126334,
+          0.45783336177161427,
+          0.32465246735834974
+        ]
+      }
+    ],
+    "caption": "Input distance on the horizontal axis. Larger ℓ gives smoother similarity.",
+    "ytitle": "Gaussian kernel"
+  },
+  "A1: the observed interpolation spike": {
+    "kind": "chart",
+    "chartType": "line",
+    "categories": [
+      "4",
+      "16",
+      "32",
+      "63",
+      "64",
+      "65",
+      "128",
+      "256"
+    ],
+    "series": [
+      {
+        "name": "Median MSE",
+        "values": [
+          0.655017,
+          0.329092,
+          0.460958,
+          7.544,
+          15.03102,
+          7.860846,
+          1.058491,
+          1.107608
+        ]
+      }
+    ],
+    "caption": "Synthetic N=64, noise variance 0.25. Categories show fitted P. Median of 20 seeds.",
+    "ytitle": "Median test MSE"
+  },
+  "A1: the role of noise": {
+    "kind": "chart",
+    "chartType": "bar",
+    "categories": [
+      "0.04",
+      "0.25",
+      "1"
+    ],
+    "series": [
+      {
+        "name": "Test MSE",
+        "values": [
+          0.59501,
+          1.038184,
+          2.593289
+        ]
+      }
+    ],
+    "caption": "Noise variance on the horizontal axis. N=64, P=128, ridgeless.",
+    "ytitle": "Mean test MSE"
+  },
+  "A2: ridge removes much of the spike": {
+    "kind": "chart",
+    "chartType": "bar",
+    "categories": [
+      "0",
+      "0.001",
+      "0.01",
+      "0.1",
+      "1"
+    ],
+    "series": [
+      {
+        "name": "Median MSE",
+        "values": [
+          15.03102,
+          3.405318,
+          1.548003,
+          0.732288,
+          0.750001
+        ]
+      }
+    ],
+    "caption": "Penalty λ on the horizontal axis. Synthetic N=P=64, noise variance 0.25.",
+    "ytitle": "Median test MSE"
+  },
+  "A3: covariance spectrum": {
+    "kind": "chart",
+    "chartType": "bar",
+    "categories": [
+      "Flat",
+      "Slow",
+      "Rapid"
+    ],
+    "series": [
+      {
+        "name": "Ridgeless",
+        "values": [
+          1.017489,
+          0.55685,
+          2.883667
+        ]
+      },
+      {
+        "name": "Ridge λ=0.1",
+        "values": [
+          0.957772,
+          0.416541,
+          0.316909
+        ]
+      }
+    ],
+    "caption": "Synthetic N=64, P=128. Equal signal variance in leading directions.",
+    "ytitle": "Mean test MSE"
+  },
+  "A4: signal alignment": {
+    "kind": "chart",
+    "chartType": "bar",
+    "categories": [
+      "Slow, head",
+      "Slow, tail",
+      "Rapid, head",
+      "Rapid, tail"
+    ],
+    "series": [
+      {
+        "name": "Ridgeless",
+        "values": [
+          0.55685,
+          1.385085,
+          2.883667,
+          13.858818
+        ]
+      },
+      {
+        "name": "Ridge λ=0.1",
+        "values": [
+          0.416541,
+          1.16791,
+          0.316909,
+          1.463058
+        ]
+      }
+    ],
+    "caption": "Synthetic N=64, P=128. Move equal predictive signal variance into weak directions.",
+    "ytitle": "Mean test MSE"
+  },
+  "A6: a nonlinear truth that features can learn": {
+    "kind": "chart",
+    "chartType": "line",
+    "categories": [
+      "32",
+      "64",
+      "128",
+      "256"
+    ],
+    "series": [
+      {
+        "name": "RFF",
+        "values": [
+          1.743337,
+          1.55534,
+          1.38386,
+          1.29218
+        ]
+      },
+      {
+        "name": "Linear",
+        "values": [
+          1.743147,
+          1.743147,
+          1.743147,
+          1.743147
+        ]
+      }
+    ],
+    "caption": "Synthetic N=64, λ=0.01. Categories show P. Both estimators include an intercept.",
+    "ytitle": "Mean test MSE"
+  },
+  "A7: nonstationarity": {
+    "kind": "chart",
+    "chartType": "bar",
+    "categories": [
+      "Stationary",
+      "Sign break",
+      "Drift",
+      "Volatility"
+    ],
+    "series": [
+      {
+        "name": "Test MSE",
+        "values": [
+          0.335873,
+          1.1336,
+          0.602294,
+          2.13149
+        ]
+      }
+    ],
+    "caption": "Synthetic N=64, P=16, λ=0.1. Eight paths. Shift scenarios differ in their DGP.",
+    "ytitle": "Mean test MSE"
+  },
+  "Matched total EDF across dimensions": {
+    "kind": "chart",
+    "chartType": "line",
+    "categories": [
+      "12",
+      "60",
+      "240",
+      "600"
+    ],
+    "series": [
+      {
+        "name": "Intercept",
+        "values": [
+          -0.4714,
+          -0.007,
+          0.3229,
+          0.2695
+        ]
+      },
+      {
+        "name": "No intercept",
+        "values": [
+          3.8075,
+          4.6981,
+          5.124,
+          4.9115
+        ]
+      }
+    ],
+    "caption": "N=12, target total EDF=3. Categories show P. Historical-average benchmark.",
+    "ytitle": "OOS R² (%)"
+  },
+  "Main CV results at P=600": {
+    "kind": "chart",
+    "chartType": "bar",
+    "categories": [
+      "12 months",
+      "60 months",
+      "120 months"
+    ],
+    "series": [
+      {
+        "name": "RFF",
+        "values": [
+          0.449463,
+          0.408592,
+          0.547693
+        ]
+      },
+      {
+        "name": "Historical average",
+        "values": [
+          0.407014,
+          0.426113,
+          0.579636
+        ]
+      }
+    ],
+    "caption": "Practical net Sharpe, 10 bps. Intercept and CV. Each window uses its own eligible dates.",
+    "ytitle": "Annualized Sharpe"
+  },
+  "Costs change the economic comparison": {
+    "kind": "chart",
+    "chartType": "line",
+    "categories": [
+      "0",
+      "10",
+      "25"
+    ],
+    "series": [
+      {
+        "name": "RFF",
+        "values": [
+          0.572444,
+          0.547693,
+          0.510502
+        ]
+      },
+      {
+        "name": "Historical average",
+        "values": [
+          0.583611,
+          0.579636,
+          0.573671
+        ]
+      }
+    ],
+    "caption": "N=120, P=600, CV with intercept. Cost in bps on the horizontal category axis.",
+    "ytitle": "Annualized Sharpe"
+  },
+  "Bandwidth and information-set sensitivity": {
+    "kind": "chart",
+    "chartType": "bar",
+    "categories": [
+      "bw=2",
+      "bw=1",
+      "bw=4",
+      "Inflation lag",
+      "No lag return"
+    ],
+    "series": [
+      {
+        "name": "OOS R²",
+        "values": [
+          -0.4245,
+          -7.1725,
+          -0.2892,
+          -1.0332,
+          -2.1078
+        ]
+      }
+    ],
+    "caption": "N=12, P=600, CV with intercept. Historical-average-relative forecast performance.",
+    "ytitle": "OOS R² (%)"
+  },
+  "A later historical check": {
+    "kind": "chart",
+    "chartType": "bar",
+    "categories": [
+      "12 months",
+      "60 months",
+      "120 months"
+    ],
+    "series": [
+      {
+        "name": "RFF",
+        "values": [
+          0.546597,
+          0.377151,
+          0.578619
+        ]
+      },
+      {
+        "name": "Historical average",
+        "values": [
+          0.607874,
+          0.641787,
+          0.714326
+        ]
+      }
+    ],
+    "caption": "2021–2025. P=600 with intercept. Sixty monthly targets, revised data.",
+    "ytitle": "Net annualized Sharpe"
+  },
+  "What our favorable Paper A anchor establishes": {
+    "kind": "table",
+    "values": [
+      [
+        "Metric",
+        "Paper A",
+        "Our run"
+      ],
+      [
+        "Variance R²",
+        "≈0.6%",
+        "0.6129%"
+      ],
+      [
+        "Gross paper Sharpe",
+        "0.47",
+        "0.4711"
+      ],
+      [
+        "Feature draws",
+        "1,000",
+        "3"
+      ],
+      [
+        "Target slice",
+        "N=12, P=12,000",
+        "N=12, P=12,000"
+      ]
+    ],
+    "caption": "No intercept, λ=1,000. Source Table I and independently executed large-P slice."
+  },
+  "The centering experiment": {
+    "kind": "table",
+    "values": [
+      [
+        "Specification",
+        "HA R² (%)",
+        "Total EDF"
+      ],
+      [
+        "None",
+        "3.8494",
+        "0.2686"
+      ],
+      [
+        "Unpenalized intercept",
+        "0.0501",
+        "1.2152"
+      ],
+      [
+        "Features only",
+        "3.5389",
+        "0.2152"
+      ],
+      [
+        "Penalized constant",
+        "3.8566",
+        "0.2695"
+      ],
+      [
+        "Response only, no restore",
+        "3.5196",
+        "0.2686"
+      ]
+    ],
+    "caption": "N=12, P=240, λ=1,000. Two correct restored-intercept implementations agree numerically."
+  },
+  "Comparison of the research claims": {
+    "kind": "table",
+    "values": [
+      [
+        "Source",
+        "Main object",
+        "Critical condition"
+      ],
+      [
+        "A",
+        "High-dimensional prediction and timing",
+        "Spectral model, shrinkage and protocol"
+      ],
+      [
+        "B",
+        "Value beyond a restored mean",
+        "Intercept-aware benchmark and tuning"
+      ],
+      [
+        "C",
+        "Specification and aggregation",
+        "Available author slides, full revision unread"
+      ],
+      [
+        "Our work",
+        "Independent mechanism checks",
+        "Conditional, exploratory historical evidence"
+      ]
+    ],
+    "caption": "The rows emphasize different estimands and assumptions. The complete paper explanations are in notes."
+  }
+}

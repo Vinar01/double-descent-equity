@@ -1,0 +1,39 @@
+{
+  "prepared_date": "2026-11-25",
+  "artifact_ref": "artifact_Cx0tN9HybqKrQveeLadIXrhdrlZROOHA",
+  "slide_count": 162,
+  "chapters": 17,
+  "charts": 14,
+  "tables": 3,
+  "guide_words": 23916,
+  "source_hashes": {
+    "DOUBLE_DESCENT_STUDY_GUIDE.md": "3f2b38490dae2bb15b3d6d2f0aadd09445563ea27fe089d2c288eec793b1750b",
+    "presentations/study_deck.json": "a6a3b0838a56c87d61dfc68f8031f775dab1cdfcfc8a5638936a4cef2d719b48",
+    "presentations/study_evidence.json": "d7e54fd0115f36cd52ec84f5eff5ef31098c08504ecae0dd1454bf9f0d34eb83",
+    "presentations/author_study_deck.js": "2c21421f19333bcc5cda481ba630ffcda52fc01a55849747de7b8d79a1ebd1da"
+  },
+  "evidence_owners": {
+    "S039": "Ridge as a spectral filter",
+    "S060": "Kernel similarity",
+    "S077": "What our favorable Paper A anchor establishes",
+    "S090": "Comparison of the research claims",
+    "S113": "A1: the observed interpolation spike",
+    "S114": "A1: the role of noise",
+    "S115": "A2: ridge removes much of the spike",
+    "S116": "A3: covariance spectrum",
+    "S117": "A4: signal alignment",
+    "S119": "A6: a nonlinear truth that features can learn",
+    "S121": "A7: nonstationarity",
+    "S126": "The centering experiment",
+    "S127": "Matched total EDF across dimensions",
+    "S128": "Main CV results at P=600",
+    "S131": "Costs change the economic comparison",
+    "S133": "Bandwidth and information-set sensitivity",
+    "S135": "A later historical check"
+  },
+  "limitations": [
+    "Latest March 2026 Paper C full text not reviewed.",
+    "Primary-source full random-matrix proofs summarized, not fully reproduced.",
+    "Historical evidence exploratory, revised data, reduced seed coverage."
+  ]
+}

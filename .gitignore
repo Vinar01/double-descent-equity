@@ -17,3 +17,6 @@ tmp/
 artifacts/report_math/
 artifacts/*.prof
 artifacts/*/*.prof
+
+# Private presentation render review and temporary authoring helpers
+.codex-study/
