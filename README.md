@@ -10,6 +10,20 @@ A Python research framework investigating double descent and benign overfitting 
 - Rolling return forecasts, chronological validation, market-timing rules, and transaction-cost modeling.
 - Reproducible configurations, deterministic seeds, dataset hashes, and numerical tests.
 
+## Research workflow
+
+Controlled simulations vary model complexity while holding the underlying data-generating assumptions explicit. The numerical layer separates estimator behavior from financial evaluation, so the same ridge and feature implementations can be checked independently before use in rolling forecasts.
+
+The historical pipeline aligns predictors and targets chronologically, fits preprocessing inside the training window, and compares forecasts under common timing and cost assumptions. Configuration files, seeds, manifests, and dataset checksums support replay. Exact replay still depends on the retained data vintage; a fresh vendor download is not automatically the same dataset.
+
+| Location | Responsibility |
+|---|---|
+| `src/dd_equity` | Estimation, features, forecasting, and analysis |
+| `configs` | Simulation and historical experiment settings |
+| `scripts` | Data acquisition and study orchestration |
+| `tests` | Numerical identities and chronology checks |
+| `docs` | Derivations, methodology, provenance, and limitations |
+
 ## Stack
 
 Python, NumPy, SciPy, pandas, statsmodels, Matplotlib, and pytest.
