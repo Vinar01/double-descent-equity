@@ -42,8 +42,9 @@ def test_no_donor_exists_at_the_exclusion_boundary():
 
 def test_retained_draws_have_identical_dates_and_correct_null_quantiles():
     path = ROOT/"artifacts"/"placebo"
-    if not (path/"manifest.json").exists():
-        pytest.skip("Local research artifacts are not required for source-only unit tests")
+    required = ("manifest.json", "draw_metrics.csv", "donor_paths.csv.gz", "null_quantiles.csv")
+    if not all((path/name).exists() for name in required):
+        pytest.skip("The retained-artifact audit requires the complete local placebo bundle")
     config = json.loads((path/"manifest.json").read_text())["config"]
     # Literal CSV 'null' is part of the schema, not a missing value.
     draws = pd.read_csv(path/"draw_metrics.csv", keep_default_na=False)

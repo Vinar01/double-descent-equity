@@ -5,6 +5,8 @@ type: software
 version: 0.1.0
 date-released: 2026-11-18
 authors:
-  - name: "Double Descent Equity project contributors"
+  - name: "Vinar01"
 license: MIT
 abstract: "Independent numerical and chronological forecasting experiments distinguishing interpolation, effective capacity and incremental market-timing value."
+
+repository-code: "https://github.com/Vinar01/double-descent-equity"
